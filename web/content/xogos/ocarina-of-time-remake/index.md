@@ -59,6 +59,9 @@ creditos:
 
 agradecementos:
   - "A [Longshot](https://git.magicbean.dev/MagicBeanDev/Longshot), o port de PC de Team MagicBean, que permite xogar o remake en Linux."
+
+video:
+  youtube: "QJRZaVUoF-8"
 ---
 
 O remake de *The Legend of Zelda: Ocarina of Time* volve contar a viaxe de Link desde o bosque Kokiri para salvar Hyrule de Ganondorf, agora co aspecto dun xogo de hoxe.
