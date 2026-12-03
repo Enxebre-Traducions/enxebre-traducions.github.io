@@ -52,6 +52,7 @@ xogos serían meses de enxeñaría inversa en vez de días de tradución.
 | [Silent Hill (USA)](https://enxebre-traducions.github.io/xogos/silent-hill/) | PlayStation e PC (Linux), co port de PC | v0.9.2 | Completa, con dobraxe opcional | ⏳ Aínda non: o comezo, ata saír do café e vencer o primeiro monstro |
 | [Crisol: Theater of Idols](https://enxebre-traducions.github.io/xogos/crisol-theater-of-idols/) | PC (Linux) | v1.0.1 | Completa, con dobraxe opcional | ✅ Si |
 | [The Legend of Zelda: Ocarina of Time (remake)](https://enxebre-traducions.github.io/xogos/ocarina-of-time-remake/) | PC (Linux), co port de PC Longshot | v1.0 | Completa (textos) | ✅ Si, xogada enteira |
+| [Oddworld: New 'n' Tasty](https://enxebre-traducions.github.io/xogos/oddworld-new-n-tasty/) | PC (Linux) | v1.0 | Completa, con dobraxe opcional | ✅ Si |
 
 «Probada por humanos» quere dicir que unha persoa xogou o xogo enteiro coa
 tradución posta. As que aínda non o están pasaron as comprobacións

@@ -20,6 +20,9 @@ body:
         - Lakeview Valley (PC)
         - Silent Hill (PS1)
         - "Crisol: Theater of Idols (PC)"
+        - Valor Mortis (PC)
+        - "The Legend of Zelda: Ocarina of Time (remake) (PC)"
+        - "Oddworld: New 'n' Tasty (PC)"
         - Outro
     validations:
       required: true
