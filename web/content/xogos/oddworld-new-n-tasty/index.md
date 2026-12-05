@@ -62,6 +62,9 @@ descargas:
   - nome: "Só textos"
     nota: "Versión 1.0.1 (.zip, 32 KB). Voces orixinais en inglés"
     url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/oddworld-new-n-tasty-v1.0.1/Oddworld-en-galego-1.0.1-so-textos.zip"
+  - nome: "Arranxo opcional: Steam Controller"
+    nota: "Aparte da tradución (.zip, 12 KB). Para que os paneis de axuda non saian baleiros co Steam Controller novo"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/oddworld-new-n-tasty-v1.0.1/Oddworld-arranxo-Steam-Controller-1.0.zip"
 
 creditos:
   - ["Tradución e dobraxe", "Enxebre Traducións, con IA"]
@@ -72,3 +75,5 @@ creditos:
 A tradución pon en galego todos os textos: menús, consellos, paneis de axuda, letreiros e os subtítulos dos vídeos. Co paquete con dobraxe, ademais, Abe fala galego cos seus compañeiros (*Ola*, *Ven comigo*, *Agarda*…), os sligs e os glukkons berran en galego e a narración dos vídeos tamén vai en galego.
 
 Unha persoa xogouna coa tradución e a dobraxe postas, e os erros que atopou xa están corrixidos. Se atopas algún outro, avísanos.
+
+Se xogas co Steam Controller novo, os paneis de axuda do xogo saen baleiros: é un fallo do xogo orixinal, pasa en calquera idioma. Para iso hai un arranxo opcional, aparte da tradución, que fai que usen as iconas do mando de Xbox. Vale coa tradución posta ou sen ela.
