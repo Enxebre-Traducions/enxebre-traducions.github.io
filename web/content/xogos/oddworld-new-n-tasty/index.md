@@ -66,6 +66,9 @@ descargas:
     nota: "Aparte da tradución (.zip, 12 KB). Para que os paneis de axuda non saian baleiros co Steam Controller novo"
     url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/oddworld-new-n-tasty-v1.0.1/Oddworld-arranxo-Steam-Controller-1.0.zip"
 
+video:
+  youtube: "Qs3w1gf_ZMY"
+
 creditos:
   - ["Tradución e dobraxe", "Enxebre Traducións, con IA"]
 ---
