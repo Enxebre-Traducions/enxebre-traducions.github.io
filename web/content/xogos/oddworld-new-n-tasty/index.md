@@ -7,7 +7,7 @@ plataforma: "PC (Linux)"
 ano: 2015
 compania: "Oddworld Inhabitants"
 xenero: "Plataformas e quebracabezas"
-version: "1.0"
+version: "1.0.1"
 estado: "Completa, con dobraxe opcional"
 
 probada: true
@@ -56,12 +56,12 @@ instalador:
 
 descargas:
   - nome: "Con dobraxe galega"
-    nota: "Versión 1.0 (.zip, 87 MB). Textos e voces"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/oddworld-new-n-tasty-v1.0/Oddworld-en-galego-1.0.zip"
+    nota: "Versión 1.0.1 (.zip, 87 MB). Textos e voces"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/oddworld-new-n-tasty-v1.0.1/Oddworld-en-galego-1.0.1.zip"
     destacada: true
   - nome: "Só textos"
-    nota: "Versión 1.0 (.zip, 32 KB). Voces orixinais en inglés"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/oddworld-new-n-tasty-v1.0/Oddworld-en-galego-1.0-so-textos.zip"
+    nota: "Versión 1.0.1 (.zip, 32 KB). Voces orixinais en inglés"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/oddworld-new-n-tasty-v1.0.1/Oddworld-en-galego-1.0.1-so-textos.zip"
 
 creditos:
   - ["Tradución e dobraxe", "Enxebre Traducións, con IA"]
