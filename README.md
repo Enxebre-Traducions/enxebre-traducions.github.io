@@ -56,6 +56,7 @@ xogos serían meses de enxeñaría inversa en vez de días de tradución.
 | [Shift at Midnight](https://enxebre-traducions.github.io/xogos/shift-at-midnight/) | PC (Linux) | v1.1 | Completa | ⏳ Aínda non |
 | [God of War (USA)](https://enxebre-traducions.github.io/xogos/god-of-war/) | PlayStation 2 | v0.4 | Completa, con dobraxe | ⏳ Aínda non: o comezo, ata a primeira parte do barco |
 | [King of Dragon Pass](https://enxebre-traducions.github.io/xogos/king-of-dragon-pass/) | PC (Linux) | v0.9 | Completa | ⏳ Aínda non: o comezo dunha partida |
+| [Phantasy Star (Japan)](https://enxebre-traducions.github.io/xogos/phantasy-star-sms/) | Master System | v0.9 | Completa (sobre a retradución de SMS Power!) | ⏳ Aínda non: o comezo, en Mesen |
 
 «Probada por humanos» quere dicir que unha persoa xogou o xogo enteiro coa
 tradución posta. As que aínda non o están pasaron as comprobacións

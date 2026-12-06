@@ -56,7 +56,7 @@
 
   const hex = (buf) => Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, "0")).join("");
   const sha1 = async (bytes) => hex(await crypto.subtle.digest("SHA-1", bytes));
-  const desdeHex = (h) => new Uint8Array(h.match(/../g).map((x) => parseInt(x, 16)));
+  const desdeHex = (h) => new Uint8Array(((h || "").match(/../g) || []).map((x) => parseInt(x, 16)));
 
   function paso(nome, estado) {
     const li = pasos.querySelector(`[data-paso="${nome}"]`);
@@ -117,7 +117,8 @@
 
   // Separa a cabeceira iNES (16 bytes) do contido. Sen cabeceira, ponse a do parche.
   function separar(rom) {
-    const temCabeceira = rom.length >= 16 && rom[0] === 0x4e && rom[1] === 0x45 && rom[2] === 0x53 && rom[3] === 0x1a;
+    // sen cfg.cabeceira (Master System e outras ROMs sen cabeceira) non se separa nada
+    const temCabeceira = !!cfg.cabeceira && rom.length >= 16 && rom[0] === 0x4e && rom[1] === 0x45 && rom[2] === 0x53 && rom[3] === 0x1a;
     if (temCabeceira) return { cabeceira: rom.subarray(0, 16), contido: rom.subarray(16) };
     return { cabeceira: desdeHex(cfg.cabeceira), contido: rom };
   }
@@ -194,7 +195,7 @@
 
       actual = "verificar";
       paso("verificar", "facendo");
-      if ((await sha1(parcheada.subarray(16))) !== cfg.sha1Saida) throw new Error("O resultado non coincide co esperado. Non descargues nada e avísanos, por favor.");
+      if ((await sha1(parcheada.subarray(cabeceira.length))) !== cfg.sha1Saida) throw new Error("O resultado non coincide co esperado. Non descargues nada e avísanos, por favor.");
       paso("verificar", "feito");
 
       romParcheada = parcheada;

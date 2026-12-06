@@ -70,3 +70,7 @@ disableKinds = ["taxonomy", "term"]
   source = "../sweet-home-famicom"
   target = "static/parches/sweet-home-famicom"
   files = ["sweethome_galego.ips", "sweethome_galego.bps", "sweethome_galego_nointro.bps"]
+[[module.mounts]]
+  source = "../phantasy-star-sms"
+  target = "static/parches/phantasy-star-sms"
+  files = ["phantasy_star_galego.ips", "phantasy_star_galego.bps"]

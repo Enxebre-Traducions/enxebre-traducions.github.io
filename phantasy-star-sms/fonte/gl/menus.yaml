@@ -1,0 +1,210 @@
+- name: OpeningCinema
+  gl: |
+    ┌────────────────────╖
+    │Primavera, DG 342   ║
+    │--------------------║
+    │Distrito residencial║
+    │de Camineet, no     ║
+    │planeta Palma.      ║
+    ╘════════════════════╝
+
+- name: WorldMenu
+  gl: |
+    ┌────────╖
+    │Estado  ║
+    │Maxia   ║
+    │Obxectos║
+    │Buscar  ║
+    │Gardar  ║
+    │Opcións ║
+    ╘════════╝
+
+- name: ChoiceMenu
+  gl: |
+    ┌───╖
+    │Si ║
+    │Non║
+    ╘═══╝
+
+- name: BattleMenu
+  gl: |
+    ┌───────╖
+    │Atacar ║
+    │Maxia  ║
+    │Obxecto║
+    │Falar  ║
+    │Fuxir  ║
+    ╘═══════╝
+
+- name: ToolShopMenu
+  gl: |
+    ┌───────╖
+    │Comprar║
+    │Vender ║
+    ╘═══════╝
+
+- name: ItemActionMenu
+  gl: |
+    ┌─────────╖
+    │Usar     ║
+    │Equipar  ║
+    │Descartar║
+    │Mover    ║
+    ╘═════════╝
+
+- name: BattleSpellsAlisa
+  gl: |
+    ┌──────────────╖
+    │Curar         ║
+    │Fuxida Rápida ║
+    │Traducir      ║
+    │Lume          ║
+    │Atar          ║
+
+- name: BattleSpellsMyau
+  gl: |
+    ┌──────────────╖
+    │Gran Remedio  ║
+    │Medo          ║
+    │Muralla       ║
+    │Máis Forza    ║
+
+- name: BattleSpellsLutz
+  gl: |
+    ┌──────────────╖
+    │Lume          ║
+    │Telepatía     ║
+    │Vento         ║
+    │Escudo Máxico ║
+    │Lóstrego      ║
+
+- name: OverworldSpellsAlisa
+  gl: |
+    ┌──────────────╖
+    │Curar         ║
+    │Teletransporte║
+
+- name: OverworldSpellsMyau
+  gl: |
+    ┌──────────────╖
+    │Gran Remedio  ║
+    │Desarmar      ║
+    │Fuxir         ║
+
+- name: OverworldSpellsLutz
+  gl: |
+    ┌──────────────╖
+    │Gran Remedio  ║
+    │Escapar       ║
+    │Telepatía     ║
+    │Abrir         ║
+    │Revivir       ║
+
+- name: SpellMenuBottom
+  gl: ╘══════════════╝
+
+- name: StatsMenuDimensions
+  gl: |
+    ┌─────────────────╖
+    │Nivel          99║
+    │Experiencia 65535║
+    │Ataque        255║
+    │Defensa       255║
+    │PV máximo     255║
+    │PM máximo     255║
+    │Mesetas     65535║
+    ╘═════════════════╝
+
+- name: EquimentMenuDimensions
+  gl: |
+    ┌────────────────────╖
+    │                    ║
+    │                    ║
+    │                    ║
+    ╘════════════════════╝
+
+- name: InventoryMenuDimensions
+  gl: |
+    ┌────────────────────╖
+    │Mesetas        65535║
+    │Seguinte            ║
+    │Item 1              ║
+    │Item 2              ║
+    │Item 3              ║
+    │Item 4              ║
+    │Item 5              ║
+    │Item 6              ║
+    │Item 7              ║
+    │Item 8              ║
+    ╘════════════════════╝
+
+- name: TopBorder10
+  gl: ┌────────────────────╖
+
+- name: BottomBorder10
+  gl: ╘════════════════════╝
+
+- name: InventoryNextMenu
+  gl: │Seguinte           ║
+
+- name: HapsbyTravelMenu
+  gl: |
+    ┌──────╖
+    │Gothic║
+    │Uzo   ║
+    │Skray ║
+    ╘══════╝
+
+- name: SoundTestMenuTop
+  gl: ┌──────────────╖
+
+- name: SoundTestMenuChipPSG
+  gl: │Chip   SN76489║
+
+- name: SoundTestMenuChipYM2413
+  gl: │Chip    YM2413║
+
+- name: SoundTestMenu
+  gl: |
+    │--------------║
+    │Título        ║
+    │Introdución   ║
+    │Cidade        ║
+    │Masmorra      ║
+    │Tenda         ║
+    │Igrexa        ║
+    │Palma         ║
+    │Batalla       ║
+    │Historia      ║
+    │Aldea         ║
+    │Vehículo      ║
+    │Motavia       ║
+    │Dezoris       ║
+    │Torre         ║
+    │Masmorra Final║
+    │Lashiec       ║
+    │Forza Escura  ║
+    │Final         ║
+    │Fin do xogo   ║
+    ╘══════════════╝
+
+- name: OptionsMenu
+  gl: |
+    ┌───────────────────────╖
+    │Velocidade de paso   x ║
+    │Experiencia          x ║
+    │Mesetas              x ║
+    │Batallas               ║
+    │Pelo de Alisa          ║
+    │Fonte                  ║
+    │Fundido                ║
+    │Velocidade do texto  x ║
+    ╘═══════════════════════╝
+
+- name: ContinueMenu
+  gl: |
+    ┌──────╖
+    │Cargar║
+    │Borrar║
+    ╘══════╝
+

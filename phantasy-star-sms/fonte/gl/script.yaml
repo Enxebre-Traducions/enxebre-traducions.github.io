@@ -1,0 +1,2724 @@
+# ********************
+# *** Introduction ***
+# ********************
+
+- offsets: 45ef
+  # Game intro
+  # Nero on ground, robot police
+  gl: |
+    Cidadáns de Camineet, o cadáver deste rapaz é un recordatorio para todos vós.<line><line>
+    ¡Non se tolerará ningún desafío a Lord Lashiec!<wait more>
+    ¿Nero? ¡NERO!<line><line>
+    ¡¿Que pasou?!<wait>
+
+- offsets: 45fa
+  # Game intro
+  # Nero, dying
+  gl: |
+    Alisa, irmá.<line><line>
+    Escóitame ben, non me queda moito tempo.<wait more>
+    Os rumores que oímos son certos. Lashiec... cambiou.<line>
+    E vai moito máis alá de que os seus soldados tomen as nosas rúas.<wait more>
+    Todas esas criaturas horribles de fóra, toda a escuridade nas nosas vidas...<line><line>
+    Dalgunha maneira, todo apunta a el.<wait more>
+    Intentei descubrir como, pero supoño que me acheguei demasiado á verdade.<line><line>
+    Agora só queda unha opción para todos nós.<wait more>
+    Hai que deter a Lord Lashiec.<line><line>
+    Se non o facemos, a escuridade coa que se aliou apoderarase de todo Algol.<wait more>
+    O meu erro foi intentar enfrontarme a el eu só.<line><line>
+    Esta xente é perigosa, vas precisar axuda.<wait more>
+    Oín historias dun guerreiro, un home chamado Tylon, que podería ser un aliado.<line><line>
+    Intentei contar coa súa axuda, pero desapareceu.<wait more>
+    Tes que atopalo, Alisa.<line><line>
+    Atopa a Tylon e derrota a Lashiec. Xuntos poderedes devolverlle a paz a Algol.<wait more>
+    Alisa... é unha carga terrible. Síntoo moito.<line><line>
+    Por favor, perdóame por pedirche isto...<wait more>
+    ...e por deixarte...<line><line>
+    ...soa...<wait>
+
+- offsets: 4605
+  # Game intro
+  # Alisa
+  gl: |
+    Nero...<wait more>
+    A túa morte non será en balde, xúroo.<line><line>
+    Non deixarei que estes monstros nos arrebaten o noso fogar.<wait more>
+    Coida de min e protéxeme, irmán.<line><line>
+    Co teu espírito ao meu carón, Lashiec non ten ningunha oportunidade.<wait>
+
+# *************************************
+# *** Camineet Residential District ***
+# *************************************
+
+- offsets: 58fc
+  # Camineet
+  # Alisa's house
+  gl: |
+    Esta é a casa de Alisa.<line><line>
+    As cousas de Nero aínda están onde as deixou.<wait>
+
+- offsets: 4b48
+  # Camineet
+  # Suelo (first visit)
+  # Note that Alisa may be dead - but it's pretty unlikely 
+  # and the original script assumes she is alive
+  gl: |
+    Alisa... enfrontarse a Lashiec é unha tolemia. Pero sei o teimuda e decidida que podes chegar a ser.<wait more>
+    Non vou gastar folgos intentando facerche cambiar de idea, só... por favor, ten coidado.<wait more>
+    Se algunha vez saes ferida, volve aquí para curarte.<wait more>
+    Levamos moito tempo sendo veciñas, xa sabes que a casa de Suelo sempre está aberta para ti.<wait>
+
+- offsets: 4b4e
+  # Camineet
+  # Suelo (subsequent visits and also immediately after the preceding text)
+  # Note: Alisa may not be alive later, so make sure the text here doesn't talk to her directly.
+  gl: |
+    Por favor, descansa un pouco. Non te esforces de máis, ¿vale? Aquí sempre serás benvida.<wait>
+- offsets: 4b62
+  # Camineet
+  # Nekiseh (first visit)
+  # Alisa is not guaranteed to be alive...
+  # Following script entry is shown immediately afterwards.
+  gl: |
+    Chámome Nekise.<line>
+    Nero pediume axuda para atopar un guerreiro chamado Tylon, ¿ti tamén o buscas?<wait more>
+    O último que souben é que estaba hospedado nunha vila chamada Shion. Quizais siga por alí preto.<wait more>
+    Teu irmán tamén me pediu que lle gardase esta Ola de Laconia.<wait more>
+    É bastante valiosa, ¿quizais che sirva de axuda na túa viaxe? Toma, por favor, lévaa.<wait>
+
+- offsets: 4b7c
+  # Camineet
+  # Nekiseh (additional text on first visit; only text on subsequent visits)
+  gl: |
+    Oxalá puidese facer algo máis por ti. Por favor, cóidate aí fóra.<wait>
+
+- offsets: 4b82
+  # Camineet resident - man
+  gl: |
+    Xa non podo saír da casa sen que a policía privada de Lashiec vixíe cada un dos meus movementos.<wait more>
+    Camineet antes era un lugar tan agradable. ¿Como chegamos a isto?<wait>
+
+- offsets: 4b88
+  # Camineet resident - man
+  gl: |
+    Algunhas masmorras teñen portas pechadas con chave. Precisarás unha Chave de Masmorra para abrilas.<wait>
+
+- offsets: 4b8e
+  # Camineet resident - man
+  gl: |
+    Algunhas masmorras están completamente ás escuras, asegúrate de levar sempre contigo unha fonte de luz.<wait>
+
+- offsets: 4b94
+  # Camineet resident - man
+  gl: |
+    Xa nin sequera podes entrar no porto espacial sen unha cousa chamada Salvocondutor.<wait more>
+    Intentei solicitar un pero dixéronme que podía tardar semanas. ¿Como se supón que vou volver á casa?<wait>
+
+- offsets: 4b9a
+  # Camineet resident - man
+  gl: |
+    Podes comprar case de todo nas cidades portuarias. ¡Unha vez ata conseguín un carné de identidade falso!<wait>
+
+- offsets: 4bba
+  # Camineet police
+  gl: |
+    Permanece dentro da zona residencial. Fóra non é seguro para os cidadáns.<wait>
+
+- offsets: 4bc0
+  # Camineet police
+  gl: |
+    Non vos podemos protexer fóra. Quedade na casa ata que pase o perigo.<wait>
+
+- offsets: 4bcd,4c26,4cc2,4d0e
+  # Road guard (without a Roadpass) - Camineet (4bcd) and Parolit (4d0e)
+  # Spaceport guard (say "no" to question about passport) - Camineet (4c26) and Parolit (4cc2)
+  gl: |
+    Cómpre autorización para pasar deste punto. ¡Retrocede ou empregaremos a forza!<wait>
+
+- offsets: 4bda,4d23
+  # Road guard (without a Roadpass) - Camineet (4bd3) and Parolit (4d23)
+  gl: |
+    Ninguén pasa por aquí sen un Salvocondutor.<wait>
+
+- offsets: 4be0,4c3a,4cd5,4d18,4d2d,5497
+  # Road guard (with a Roadpass) - Camineet (4be0) and Parolit (4d18, 4d2d)
+  # Spaceport guard (say "yes" with a Passport) - Camineet (4cd5) and Parolit (4c3a)
+  # Triada prison guard (say "yes" with a Roadpass) (5497)
+  gl: |
+    De acordo, adiante.<wait>
+
+- offsets: 4ba0
+  # Camineet resident - man
+  gl: |
+    ¿Coñeces todos os planetas do Sistema Solar de Algol?<end>
+
+- offsets: 4bb4
+  # Camineet resident - man - "no" to question about Algol
+  # <number> is always 3.
+  gl: |
+    Algol está formado por tres planetas - Palma, Motavia e Dezoris.<wait more>
+    Cada un deles ten unha atmosfera única, polo que todos teñen características distintas.<wait more>
+    Palma, como ben sabes, é un planeta verde. Temos a sorte de contar con grandes prados e bosques.<wait more>
+    A paisaxe desértica sen fin de Motavia é dura, pero ten a súa propia beleza.<wait more>
+    E Dezoris é un planeta de xeo. Moi pouca vida prospera na súa superficie conxelada.<wait more>
+    Os nosos tres fermosos planetas están ameazados polas ambicións de Lashiec.<wait more>
+    Cada día estamos máis preto dunha crise que non terá volta atrás.<wait>
+
+- offsets: 4ba9,4e06,4e26
+  # Camineet resident - man - "yes" to question about Algol
+  # Eppi resident - "yes" to question about strongest material
+  # Eppi resident - "no" to question about Dungeon Key
+  gl: |
+    Oh. De acordo.<wait>
+
+# ************************************
+# *** Parolit Residential District ***
+# ************************************
+
+- offsets: 4bf1
+  # Woman
+  gl: |
+    Benvida ao distrito residencial de Parolit.<wait>
+
+- offsets: 4bf7
+  # Man
+  gl: |
+    O bosque está especialmente perigoso ultimamente, ten coidado se vas para alá.<wait>
+
+- offsets: 4bfd
+  # Man
+  gl: |
+    Corre o rumor de que Medusa volveu á súa cova, xusto ao sur de aquí.<wait more>
+    Din que cunha soa mirada te converte nunha estatua viva. Iso non pode ser verdade, ¿non si?<wait>
+
+- offsets: 4c03
+  # Man
+  gl: |
+    Se buscas unha cidade portuaria, Shion está xusto ao leste de aquí.<wait>
+
+- offsets: 4c09
+  # Man
+  gl: |
+    O noso Porto Espacial voa directamente a Paseo, a capital de Motavia.<wait more>
+    Encantaríame ir algún día. ¡Nunca saín do planeta antes!<wait>
+
+- offsets: 4c0f
+  # Man
+  gl: |
+    ¿Sabías que hai un paso subterráneo que vai cara ao oeste, cara ao Bosque de Gothic?<wait more>
+    Seica está por aquí preto, pero non dou con el.<wait>
+
+
+# ***********************
+# *** Port town Shion ***
+# ***********************
+
+- offsets: 4c40
+  # Man
+  gl: |
+    Non somos a única forma de vida intelixente no Sistema Solar de Algol, ¿sabes?<wait more>
+    En Motavia hai Motavianos, e en Dezoris hai Dezorianos. ¡Algúns ata falan a nosa lingua!<wait more>
+    Encantaríame conversar cun alieníxena de verdade algún día...<wait>
+
+- offsets: 4da7
+  # Man (if you haven't bought Myau yet)
+  # If you want to mention a cardinal direction, Medusa's Cave is south-west of Shion.
+  gl: |
+    Si, Tylon estivo aquí. Dixo que ía cara ao suroeste para matar a Medusa. Non o volvín ver dende entón.<wait more>
+    Pero non estaba só, ¡viaxaba cun animal falante! ¡Non o podía crer!<wait more>
+    Levaba ao pescozo un frasco dunha medicina que parecía importante. ¿Para que servirá?<wait>
+
+- offsets: 4dac
+  # Same man (after you get Myau)
+  gl: |
+    Xa era hora de que alguén se enfrontase a Lashiec. Que Deus te acompañe.<wait>
+
+- offsets: 4db6
+  # If you haven't bought Myau yet
+  gl: |
+    Isto vai parecer unha tolería, pero atopei un animal falante vagando pola masmorra de Medusa.<wait more>
+    Vendinllo a un comerciante de Paseo. ¡O pequeno valía unha fortuna!<wait>
+
+- offsets: 4dbb
+  # Same person as above (if you have bought Myau)
+  # He'd just sold Myau for a huge sum of money earlier, so he's probably more greedy than destitute.
+  gl: |
+    A economía afundiuse dende que Lashiec chegou ao poder.<wait more>
+    Estou sen un patacón, non sei que facer...<wait>
+
+- offsets: 4dc1
+  # The peninsula is more south-east than south.
+  gl: |
+    A Cova de Iala está na península ao sueste de aquí.<wait>
+
+- offsets: 4dc7
+  gl: |
+    Benvida a Shion, o porto máis concorrido de Palma... ou polo menos érao.<wait more>
+    Tal como está o mundo ultimamente, xa non hai moito comercio.<wait>
+
+- offsets: 4dcd
+  gl: |
+    Os Bosques de Eppi son moi confusos para orientarse, necesitas un Compás para atravesalos.<wait>
+
+- offsets: 4dd3
+  gl: |
+    O único xeito de abrir unha porta selada con maxia é lanzando un feitizo teu.<wait>
+
+- offsets: 4dd9
+  gl: |
+    Cara ao norte, pasada a prisión, está o orgullo de Palma, un fermoso outeiro chamado Baya Marlay.<wait more>
+    Mágoa que agora xa ninguén poida chegar alí...<wait>
+
+- offsets: 4ddf
+  # Woman next to dock
+  gl: |
+    Antes adoitaba explorar a cova de Naula, na costa ao norte de Baya Marlay.<wait more>
+    Pero con todos estes monstros que apareceron de súpeto, xa non me podo achegar.<wait>
+
+- offsets: 2dab
+  # Trader (first time you buy the Secret Thing)
+  gl: |
+    Non sei quen te cres que es, pero aquí non vendemos cousas así. Esquéceo.<wait>
+
+- offsets: 2db0
+  # Trader (second time you buy the Secret Thing)
+  gl: |
+    Déixao xa, ¿queres? Xa cho dixen, somos un negocio legal.<wait more>
+    Fóra da miña tenda.<delay>
+
+- offsets: 2ddc
+  # Trader (third time you buy the Secret Thing)
+  gl: |
+    Non te vas render, ¿verdade? Está ben, cólleo.<wait more>
+    Un Salvocondutor, asinado e certificado. Pero isto non cho din eu, ¿entendido?<wait>
+
+# ******************
+# *** Eppi woods ***
+# ******************
+
+- offsets: 578f
+  gl: |
+    Perdícheste no bosque.<wait>
+
+# ***********************
+# *** Palma Spaceport ***
+# ***********************
+
+- offsets: 4c9e
+  # Luggage handler
+  gl: |
+    Benvida ao Porto Espacial de Palma. Todas as naves viaxan nunha soa dirección cara a Paseo, a capital de Motavia.<wait>
+
+- offsets: 4ca4
+  # Luggage handler
+  gl: |
+    O Gobernador Xeral goberna toda Motavia desde a súa oficina en Paseo.<wait>
+
+- offsets: 4caa
+  # Luggage handler
+  gl: |
+    ¿Estiveches algunha vez en Gothic? Nos vellos tempos, naves coma estas construíanse no seu laboratorio.<wait>
+
+- offsets: 4c1d,4cb7
+  # Airstrip guards
+  gl: |
+    ¿Tes un Pasaporte?<end>
+  
+- offsets: 4c30,4ccf
+  # 4c30, 4ccf = Airstrip guards (answering yes to "Do you have a passport" if you don't have one)
+  gl: |
+    ¿E ben? A ver.<wait>
+
+- offsets: 4d33
+  # Passport office
+  gl: |
+    ¿Estás aquí para solicitar un Pasaporte?<end>
+
+- offsets: 4d44
+  # Passport office
+  gl: |
+    A lei esíxeme que lle faga unha serie de preguntas.<wait more>
+    ¿Foi condenada algunha vez por algún crime?<end>
+
+- offsets: 4d55
+  # Passport office
+  gl: |
+    ¿Padece algunha enfermidade que poida ser contaxiosa para os outros pasaxeiros?<end>
+
+- offsets: 4d6c
+  # Passport office
+  # <number> is always 100.
+  gl: |
+    Hai unha taxa de tramitación de <number> mesetas. ¿Está disposta a pagala?<end>
+
+- offsets: 4d91
+  # Passport office
+  gl: |
+    ¡Perfecto! Aquí ten o seu pasaporte. Asegúrese de levalo sempre consigo.<wait more>
+    ¿Seguinte?<wait>
+
+- offsets: 4d3e,4d77,4eca
+  # Passport office (say "no" to question about applying)
+  # Passport office (say "no" to question about paying)
+  # Paseo trader (say "no" to offer to trade the Laconian Pot for Myau)
+  gl: |
+    Ah, de acordo entón.<wait>
+
+- offsets: 4d4f,4d60
+  # Passport office (say "yes" to question about doing bad things)
+  # Passport office (say "yes" to question about having an illness)
+  gl: |
+    Síntoo, non cumpre os requisitos. Pode volver intentalo máis tarde. ¿Seguinte?<wait>
+
+- offsets: 5939
+  gl: |
+    Este é un voo sen escalas a Motavia. ¿Sobe?<end>
+
+
+# ***********************
+# *** Paseo Spaceport ***
+# ***********************
+
+- offsets: 4e31
+  # Luggage handler
+  gl: |
+    Isto é Paseo, o único porto espacial de Motavia.<wait>
+
+- offsets: 4e37
+  # Luggage handler
+  gl: |
+    É época de cría das Formigas León, ten coidado aí fóra. Vólvense feroces.<wait>
+
+- offsets: 4e3d
+  gl: |
+    Oín dicir que hai unha tenda de pasteis na cova de Naula, en Palma.<wait more>
+    ¿Pregúntome se terá clientela nunha cova coma esa?<wait>
+
+- offsets: 5949
+  gl: |
+    Esta lanzadeira vai cara a Palma. ¿Sobe?<end>
+  
+
+# *************
+# *** Paseo ***
+# *************
+
+- offsets: 4e43
+  gl: |
+    Mesmo o Gobernador Xeral está a malas con Lashiec.<wait>
+
+- offsets: 4e49
+  gl: |
+    Tes que traer un agasallo se te vas reunir co Gobernador Xeral.<wait>
+
+- offsets: 4e4f
+  gl: |
+    O Gobernador Xeral é moi lambón.<wait>
+
+- offsets: 4e55
+  gl: |
+    A cova de Mahal está nas montañas ao norte de Paseo.<wait>
+
+- offsets: 4e5b
+  gl: |
+    Isto é Paseo, a capital de Motavia.<wait>
+
+- offsets: 4e61
+  gl: |
+    Non hai xeito de pasar polas Formigas León a pé, pero oín dicir que hai outra maneira...<wait>
+
+- offsets: 4e67
+  gl: |
+    Hai monstros intelixentes, pero falan unha lingua diferente da nosa.<wait>
+
+- offsets: 4e7f
+  # Trader (before getting Myau)
+  # <number> is always 10.
+  # Note that the number is 1,000,000,000, which could be either "a billion" or "a milliard", depending on your language.
+  gl: |
+    ¿Viches algunha vez un animal que fala? Teño un aquí mesmo. Ben raro. Pode que sexa o único.<wait more>
+    Mil millóns de mesetas e é teu. ¿Que che parece?<end>
+
+- offsets: 4e8a
+  # Trader (say yes to previous question)
+  gl: |
+    ¡Vaia!, ¿en serio?<wait more>
+    Ei, ¿a onde vas?<delay>
+
+- offsets: 4e98
+  # Trader (say no to previous question, and have a Laconian pot)
+  gl: |
+    Que mágoa.<wait more>
+    ...agarda un intre. ¿Iso é unha Ola de Laconia?<wait more>
+    ¿Que tal un troco, a ola pola bóla de pelo?<end>
+
+- offsets: 4ea9
+  # Trader (say yes to previous question)
+  gl: |
+    Dáme mágoa ver marchar o pequeniño, pero non podo deixar pasar un trato coma este. Cóidao ben.<wait>
+
+- offsets: 4e73
+  # Trader (after getting Myau)
+  gl: |
+    ¡Gañei unha fortuna vendendo esa Ola de Laconia! ¡Grazas!<wait>
+
+# ******************************
+# *** Character Intro - Myau ***
+# ******************************
+
+- offsets: 4643
+  # Alisa
+  gl: |
+    Supoño que agora somos compañeiros, ¿non?<line><line>
+    Son Alisa. ¿Como te chamas?<wait>
+
+- offsets: 464e
+  # Myau
+  gl: |
+    Myau.<wait>
+
+- offsets: 4659
+  # Alisa
+  gl: |
+    Ola, Myau. Busco un home chamado Tylon.<wait more>
+    Corre o rumor de que viaxaba cun animal falante.<line><line>
+    ¿Serás ti, por casualidade?<wait>
+
+- offsets: 4664
+  # Myau
+  gl: |
+    ¡Tylon quedou convertido en pedra cando tentaba matar a Medusa!<line><line>
+    Podemos curalo con esta medicina, pero non consigo abrir a tapa...<wait>
+
+- offsets: 466f
+  # Alisa
+  gl: |
+    Creo que me podo ocupar diso.<line><line>
+    Veña, ¡imos axudalo!<wait>
+
+
+# ******************************
+# *** Cave South of Camineet ***
+# ******************************
+
+- offsets: 57ec
+  gl: |
+    ¡Algo converteu esta persoa en pedra! Quizais poida volver á normalidade...<wait>
+
+- offsets: 25bd,2636
+  # Using "Alsuline" or "Polymeteral"
+  # This comes immediately after the "Alisa took out the item" message.
+  # Since it's used for the Polymeteral, too, it may not be Alisa.
+  gl: |
+    Entón <el/ela> abriu a tapa do frasco e verteu o seu contido.<wait more>
+    ¡Está a funcionar!<delay>
+
+- offsets: 25af,260c,262d
+  # Using "Alsuline" or "Polymeteral" but only Myau is alive
+  # As this follows "Myau took out the <item>." you can assume that context and use a pronoun instead of Myau's name.
+  gl: |
+    Pero el non puido abrir a tapa do frasco.<wait>
+
+
+# ********************************
+# *** Character Intro - Tylon ***
+# ********************************
+
+- offsets: 4688
+  # Tylon
+  # Note that Myau may be dead here, but Alisa is definitely alive (to open the bottle).
+  # So Tylon can't talk to Myau directly.
+  gl: |
+    Ah, Myau atopou axuda. Grazas por salvarme.<line>
+    Aínda así non sei se servirá de moito.<wait more>
+    Se non puidemos derrotar a Medusa, non temos ningunha posibilidade contra Lashiec.<wait>
+
+- offsets: 4693
+  # Alisa
+  gl: |
+    Mataron o meu irmán Nero cando tentaba derrocar a Lashiec.<wait more>
+    Vou destruílo, custe o que custe.<line><line>
+    Nero deume o teu nome xusto antes de morrer e dixo que poderías axudarme.<wait>
+
+- offsets: 469e
+  # Tylon
+  gl: |
+    Xa vexo. Pois entón, por Nero, ¡formemos equipo!<line><line>
+    Sempre hai sitio para un máis, ¿verdade, Myau?<wait>
+
+- offsets: 46a9
+  # Alisa
+  gl: |
+    Dime unha cousa antes de marchar.<line><line>
+    Dixeches que tentabas matar a Medusa. ¿Por que?<wait>
+
+- offsets: 46b4
+  # Tylon
+  gl: |
+    Ah, é porque ten unha machada máxica, e quéroa.<line><line>
+    ¿Se cadra podemos collela de camiño cara a Lashiec?<wait more>
+    De todos os xeitos, escondín un Compás nun corredor sen saída desta cova.<line><line>
+    Veña, imos buscalo. Seguro que nos vai vir ben.<wait>
+
+
+# ************
+# *** Eppi ***
+# ************
+
+- offsets: 4de5
+  # Villager
+  gl: |
+    Non me estrañaría que ao Gobernador Xeral de Motavia lle parecese ben o que fas.<wait more>
+    Quizais ata che poida axudar na túa misión. ¿Xa falaches con el?<wait>
+
+- offsets: 4deb
+  # Villager
+  gl: |
+    Todos os grandes espers viven en Motavia.<wait>
+
+- offsets: 4df1
+  # Villager
+  gl: |
+    Hai moito tempo, un profesor chamado Luveno tiña un laboratorio de investigación no bosque de Gothic.<wait more>
+    ¿Aínda estará aí?<wait>
+
+- offsets: 4df7
+  # Villager
+  gl: |
+    ¡Benvida á aldea de Eppi!<wait more>
+    Nos últimos tempos non recibimos moitas visitas, agora que o bosque está cheo de monstros.<wait>
+
+- offsets: 4dfd
+  # Villager
+  gl: |
+    Así que vas enfrontarte ao vello Lashiec, ¿eh?<wait more>
+    Ou es tola, ou es máis forte do que pareces.<wait more>
+    Sexa como for, admiro a túa valentía. ¿Necesitas unha Chave de Masmorra?<end>
+
+- offsets: 4e17
+  # Villager (yes to previous question)
+  gl: |
+    Escondín unha dentro do almacén que hai nas aforas do barrio residencial de Camineet.<wait more>
+    Deixeina moi ben escondida, así que se xa estiveches alí, igual convén que lle botes outro ollo.<wait>
+
+- offsets: 4e1d
+  # Villager
+  gl: |
+    ¿Sabes cal é o material máis duro e resistente do mundo?<end>
+
+- offsets: 4e2b
+  # Villager (no to previous question)
+  gl: |
+    ¡É a Laconia! ¡As armas de Laconia son as máis fortes de todo Algol!<wait>
+
+# ******************
+# *** Naula Cave ***
+# ******************
+
+- offsets: 5373
+  # Shortcake Salesman
+  # <number> is always 280.
+  gl: |
+    ¡Anda, un cliente! Alégrome de que nos atopases. Desculpa polo sitio...<wait more>
+    Os meus bolos son os mellores de Algol, e unha ganga por só <number> mesetas. ¿Queres un?<end>
+- offsets: 5355,53a5
+  # Shortcake salesman (after purchase)
+  # Also Sopia villager if you give him a PelorieMate.
+  # Note the similarity to index 198.
+  gl: |
+    ¡Grazas!<wait>
+
+# *********************
+# *** Paseo (again) ***
+# *********************
+
+- offsets: 4fd4
+  # Guards outside Underground Passage to Governor's Mansion
+  gl: |
+    zzz...<wait>
+
+- offsets: 5627
+  # Guard inside Underground Passage to Governor's Mansion
+  gl: |
+    ¡Alto! ¿Trouxeches un regalo para o Gobernador Xeral?<end>
+
+- offsets: 564b
+  # Guard inside Underground Passage to Governor's Mansion (yes to previous question, have shortcake)
+  gl: |
+    Ah, un Bolo. Ficará encantado. Gardareino eu por ti.<wait more>
+    Podes pasar.<wait>
+
+- offsets: 5651
+  # Guard inside Underground Passage to Governor's Mansion (yes to previous question, no shortcake)
+  gl: |
+    ¡Estes non son agasallos axeitados!<wait>
+
+- offsets: 5632
+  # Guard inside Underground Passage to Governor's Mansion (no to previous question)
+  gl: |
+    ¡Non podo deixarte pasar sen un agasallo!<wait>
+
+- offsets: 4f19
+  # Governor-General (first visit)
+  # Last part falls through to the following entry, we do not do that here.
+  gl: |
+    Benvida. Son o Gobernador Xeral deste planeta. Chegaches moi lonxe. Por favor, séntate.<wait more>
+    Sei por que estás aquí. Desde logo, non o mantiveches en segredo. Vas matar a Lashiec.<wait more>
+    Lashiec é un home poderoso. Non, é máis ca un home. Xa está por riba desas limitacións.<wait more>
+    Es moi valente por enfrontarte a el. Pero a valentía, témome, non será dabondo.<wait more>
+    Vai. Acaba con el. Non te deterei. De feito, ofrecereiche a miña axuda.<wait more>
+    Un poderoso esper chamado Lutz vive na cova de Mahal, ao norte de aquí. Lévalle esta carta.<wait more>
+    Coa súa axuda, teño fe en que o conseguirás. Volve aquí cando o teñas feito.<wait>
+
+- offsets: 4f13,4fc6
+  # Governor-General (subsequent visits)
+  gl: |
+    Volve aquí cando derrotes a Lashiec. Que Deus te acompañe.<wait>
+
+- offsets: 4f2f
+  # Governor-General (before nightmare)
+  gl: |
+    Debes de estar cansada da viaxe. ¿Por que non descansas aquí un pouco?<wait>
+
+- offsets: 4fda
+  # Lady in Guest House
+  gl: |
+    Tes cara de cansada. ¿Por que non descansas aquí un anaco?<wait>
+  
+- offsets: 4ff9
+  # Lady in Guest House (after resting)
+  gl: |
+    Boa sorte aí fóra. Vaiche facer falta.<wait>
+
+- offsets: 4f5b
+  gl: |
+    Caíches nun sono profundo...<delay>
+
+- offsets: 4fa2
+  gl: |
+    Foi todo un soño...<wait>
+
+- offsets: 4f0d
+  # Governor-General (return after dream):
+  gl: |
+    Non hai nin un instante que perder.<wait more>
+    Por favor, ten coidado.<line>
+    Rezo pola túa seguridade.<wait>
+
+- offsets: 4ed6
+  # (after defeating LaShiec)
+  gl: |
+    ¡Está baleiro! ¿Onde está o Gobernador Xeral?<wait>
+
+# ******************
+# *** Mahal cave ***
+# ******************
+
+- offsets: 53c4
+  # If you haven't found Lutz yet (unused/impossible?)
+  gl: |
+    Como as ordes veñen do Gobernador Xeral, seguro que Lutz te escoita.<wait>
+
+- offsets: 53c9
+  # If you have found Lutz (unused?)
+  gl: |
+    ¡Ola!<wait>
+
+- offsets: 53df
+  # Lutz
+  gl: |
+    ¿Quen sodes?<line><line>
+    Estou tentando adestrar. Non me interrompades.<wait>
+
+
+# ******************************
+# *** Character Intro - Lutz ***
+# ******************************
+- offsets: 46e7
+  # Will show a picture of whichever of the party is alive at this point,
+  # prefering Alis, then Myau, finally Tylon. Make sure you don't assume
+  # which character it is during this conversation.
+  gl: |
+    Ti debes ser Lutz. Teño unha carta para ti do Gobernador Xeral.<line><line>
+    ¿Importache lela?<wait>
+
+- offsets: 46f2
+  gl: |
+    Deixádeme ver iso.<wait more>
+    ...Ah. Entendo. Así que chegamos a isto.<line><line>
+    Desculpade a miña hostilidade de antes.<wait more>
+    Xuntos debemos protexer Algol de caer nas mans do mal.<line><line>
+    Primeiro, debemos atoparnos co Dr. Luveno, no bosque de Gothic.<wait more>
+    Se mal non lembro, podemos chegar alí por unha boca de sumidoiro na Estación Espacial de Camineet.<line><line>
+    ¡Imos, rápido!<wait>
+
+
+# ********************
+# *** Gothic Woods ***
+# ********************
+- offsets: 500b,5034,533a,54a9
+  # Villager x2
+  # Sopia villager
+  # Triada prisoner
+  gl: |
+    Viríame ben un PelorieMate. ¿Podes darme un?<end>
+
+- offsets: 5028
+  # Villager (yes to previous question, and you have a PelorieMate)
+  gl: |
+    Grazas. Supoño que andas a buscar o Dr. Luveno, ¿non? Si, o seu laboratorio estaba aquí.<wait more>
+    Pero xa non. O tipo toleou. Ao final encerraron a ese tolo.<wait more>
+    Téñeno preso en Triada, unha prisión ao sur de aquí.<wait>
+
+- offsets: 502e,5055,535b
+  # Sopia villager (yes to previous question, and you don't have a PelorieMate)
+  # Gothic Woods villager (yes to previous question, and you don't have a PelorieMate) x2
+  gl: |
+    Un momento, ¿non tes ningún? ¡¿Entón por que me dis que si?! ¡Marcha de aquí!<wait>
+
+- offsets: 5016,503f,54b4
+  # Villager x2 (no to previous question)
+  # Triada prisoner
+  gl: |
+    Entón non teño nada que dicirche. Marcha de aquí.<wait>
+
+- offsets: 504f
+  # Another villager (yes to previous question, and you have a PelorieMate)
+  gl: |
+    Grazas, forasteiro.<wait more>
+    Ao final do longo camiño cara ao sur, hai unha torre antiga.<wait more>
+    ¡Din que alí hai un monstro que te converte en pedra con só miralo!<wait>
+
+- offsets: 5856
+  # Villager guarding open field (no Luveno/Hapsby)
+  # Also pointed to by indices 27c, 27e, 280 but these aren't used.
+  gl: |
+    ¡Ei! ¡Fóra do meu territorio! ¡A partir de aquí todo é meu!<wait>
+
+- offsets: 585c
+  # Villager guarding open field (have Luveno/Hapsby)
+  gl: |
+    Ben, supoño que teño que facer o que manda o Dr. Luveno. Podes pasar.<wait>
+
+# *********************
+# *** Triada Prison ***
+# *********************
+
+- offsets: 5485,55b3
+  # Guard Near Entrance
+  # Also index 21c: robot police in Baya Marlay Prison
+  gl: |
+    ¿Tes un Salvocondutor?<end>
+
+- offsets: 549d,55e0
+  # Guard Near Entrance (no to previous question)
+  # Same sequence in Baya Marlay Prison
+  gl: |
+    Intruso detectado. Iniciando a secuencia de eliminación.<wait>
+
+- offsets: 54ca
+  # 54ca = Triada prisoner if you say yes but don't have a PelorieMate
+  # Split up from 4c30,4ccf to allow different translations from the usage by airstrip guards
+  # TODO: consider rewriting this and the split version accordingly
+  gl: |
+    ¡Non me vaciles!<wait>
+
+- offsets: 54c4
+  # Prisoner (if you give PelorieMate)
+  gl: |
+    Grazas. Sabes, diga o que diga a xente, as arañas son en realidade criaturas moi sabias.<wait>
+
+- offsets: 54ea
+  # Prisoner
+  gl: |
+    A antiga estrutura situada no corazón das Montañas de Gothic chámase Torre de Medusa.<wait>
+
+- offsets: 550c
+  # Spider
+  gl: |
+    ¡Un produto químico chamado Polymeteral disolve calquera material!<wait more>
+    ...vaia, calquera cousa menos a Laconia, claro.<wait>
+
+- offsets: 54f0
+  # Prisoner
+  gl: |
+    ¡Ai, ola! ¡Hai moito tempo que non vexo a ninguén! ¿Quedas a falar un anaco?<end>
+
+- offsets: 54f9
+  # Prisoner (yes to previous question)
+  gl: |
+    Teño un amigo en Bartevo.<wait more>
+    Imaxino que as cousas están bastante mal por alí con eses pozos de lava e todo iso.<wait more>
+    Se o ves, ¿poderías dicirlle ‘ola’ de parte miña?<wait>
+
+- offsets: 54d0
+  # Prisoner
+  gl: |
+    ¿Oíches falar do robot Hapsby?<end>
+
+- offsets: 54de
+  # Prisoner (no to previous question)
+  gl: |
+    ¡É un robot feito de Laconia!<wait more>
+    Luveno creou a Hapsby como un prototipo de piloto de nave espacial.<wait more>
+    Abandonárono nun vertedoiro e deixaron que podrecese. Que desperdicio...<wait>
+
+- offsets: 54e4
+  # Prisoner
+  gl: |
+    As erupcións volcánicas cubriron o outro lado das montañas cunha chea de lava.<wait>
+
+- offsets: 5453
+  # Dr Luveno (first time)
+  gl: |
+    Si, son o Dr. Luveno. ¡Se viñeches rescatarme, esquéceo! Non vou a ningunha parte.<wait>
+
+- offsets: 545e
+  # Dr Luveno (second time)
+  gl: |
+    ¿Que? ¡¿Que queres que che constrúa unha nave espacial?! ¿Por que ía facer iso? Vaite, déixame en paz.<wait>
+
+- offsets: 5464
+  # Dr Luveno (third time)
+  gl: |
+    ¿Outra vez? Ah, ríndome. Construireiche a nave espacial, pero cunha condición.<wait more>
+    Tes que prometerme que seguirás as miñas instrucións ao pé da letra, pida o que pida. ¿De acordo?<end>
+
+- offsets: 546d
+  # Dr Luveno (no to previous question)
+  gl: |
+    Se non fas o que che digo, non hai xeito de que poida axudarte.<wait>
+
+- offsets: 5477
+  # Dr Luveno (yes to previous question)
+  gl: |
+    Ben. Entón, marcho cara á vila de Gothic para empezar. Vémonos alí.<wait more>
+    Oh, non te preocupes por min, son máis duro do que parezo. Chegarei polo meu propio pé.<wait>
+
+- offsets: 510d,5428
+  # Man in underground tunnel
+  gl: |
+    ¡Non me distraias! Estou moi ocupado.<wait>
+
+- offsets: 542f
+  # Man in underground tunnel
+  gl: |
+    ¿Que? ¿Liberastes o doutor Luveno?<wait more>
+    ¡¿Que?! ¿Estavos a construír unha nave espacial?!<wait more>
+    É demasiado vello para isto. Será mellor que vaia botarlle unha man.<wait>
+
+# *****************
+# *** Iala Cave ***
+# *****************
+
+- offsets: 5436
+  gl: |
+    Vin entrar moitos homes na cámara interior.<wait more>
+    Saír, porén, é outra historia.<wait more>
+    Nunca vin saír ninguén con vida de aí.<wait>
+
+# **********************
+# *** Medusa's Tower ***
+# **********************
+
+- offsets: 5512
+  gl: |
+    Chegastes moi lonxe. Pronto coñeceredes a verdade.<wait>
+
+- offsets: 5518
+  # Old man in an actual dead end
+  gl: |
+    ¡Saíde de aquí mentres aínda respirades! ¡Non sabedes a que vos enfrontades!<wait>
+
+- offsets: 551e
+  gl: |
+    Sodes moi valentes por chegar ata aquí. ¡Coidado coas trampas agochadas!<wait>
+
+- offsets: 16a8
+  # Being attacked by Medusa without the Shield of Perseus equipped
+  gl: |
+    <player> converteuse en pedra.<wait>
+
+
+# *******************************
+# *** Dr. Luveno’s Laboratory ***
+# *******************************
+
+- offsets: 507b
+  # Dr Luveno (if you didn't talk to his assistant yet)
+  gl: |
+    Por fin. ¿Por que tardastes tanto? Primeiro, necesito que vaiades buscar o meu asistente.<wait more>
+    Probablemente estea agochado no túnel subterráneo. É tímido, ese. É irritante.<wait>
+
+- offsets: 508b
+  # Dr Luveno
+  # <number> is always 1200.
+  gl: |
+    Ben. Parece que xa está reunido o meu equipo.<wait more>
+    Que, ¿non cres que dúas persoas poidan construír unha nave espacial?<wait more>
+    ¡Pois que saibades que xa construía estas naves cando andabades en cueiros!<wait more>
+    Agora ben, está o tema do prezo. Unha nave espacial non sae de balde, ¿sabedes?<wait more>
+    Preciso <number> mesetas por adiantado. ¿Podedes cubrilo?<end>
+
+- offsets: 50b5
+  # Dr Luveno (yes to the previous question)
+  gl: |
+    Estupendo. Comezaremos a construción de inmediato.<wait more>
+    É un traballo delicado, así que faime un favor e non me molestedes nun anaco, ¿de acordo?<wait>
+
+- offsets: 50a7
+  # Dr Luveno (if you don't have enough money)
+  gl: |
+    ¿Non tedes dabondo? ¡Ide conseguir máis!<wait>
+
+- offsets: 5096
+  # Dr Luveno (no to the previous question)
+  gl: |
+    Ah, así que me fixeches perder o tempo. Marabilloso.<wait>
+
+- offsets: 50c3
+  # Dr Luveno (first two times you talk to him)
+  gl: |
+    Por favor, a perfección non se pode apurar.<wait more>
+    A menos que queirades acabar varados no espazo, dádenos tempo.<wait more>
+    ¿Non podedes ir dar unha volta por unha cova ou algo así? Estamos moi ocupados.<wait>
+
+- offsets: 50d1
+  # Dr Luveno (third time)
+  gl: |
+    ¡Conseguido! Esta é a miña mellor obra ata o de agora.<wait more>
+    Chámolle a Luveno. Soa ben, ¿non vos parece?<wait>
+
+- offsets: 50de
+  # If you don't have Hapsby already
+  gl: |
+    Pero témome que a Luveno non pode ser pilotada por un humano...<wait>
+
+- offsets: 50eb
+  # If you don't have Hapsby already
+  gl: |
+    Hai anos construín un robot chamado Hapsby só para este fin.<wait more>
+    Seguramente aínda está nesa morea de chatarra de Bartevo.<wait more>
+    Vai buscalo, ¿vale? Iso si, ten coidado onde pisas. Bartevo está rodeada de lava.<wait more>
+    ¡Non me miredes así! Acordastes seguir as miñas instrucións.<wait more>
+    Eu xa cumprín coa miña parte do trato, agora ide cumprir coa vosa.<wait>
+
+- offsets: 50f6
+  # Luveno (if you have Hapsby)
+  gl: |
+    Ah, meu pequeno Hapsby, ¡volviches á casa!<wait more>
+    Excelente. ¡Con Hapsby podedes pilotar a Luveno polo espazo!<wait more>
+    E xusto a tempo. A seguridade do porto espacial endureceuse.<wait more>
+    ¡Ide! ¡A Luveno está atracada xusto ás aforas da vila! ¡Ide probala!<wait>
+
+- offsets: 5071
+  # Luveno (subsequent visits)
+  gl: |
+    ¿Que tal vai a Luveno? Coidádea ben.<wait>
+
+# Spaceports now closed...
+- offsets: 4cec
+  gl: |
+    A seguridade de Algol está agora en nivel de alerta vermella. As viaxes espaciais están prohibidas para todos os cidadáns.<wait>
+
+- offsets: 4cfd
+  gl: |
+    Todos os Pasaportes existentes quedan invalidados desde agora e deben ser destruídos. Confiscámosche o teu.<wait>
+
+
+# ***************
+# *** Bartevo ***
+# ***************
+
+- offsets: 4fff
+  # Villager
+  gl: |
+    Bartevo é o meu territorio, forasteira. Non andes metendo o nariz por aquí.<wait>
+
+- offsets: 5005
+  # Villager
+  gl: |
+    Alguén me contou que hai un robot perfectamente funcional tirado nunha destas montañas de lixo.<wait more>
+    ¿Pregúntome se será verdade?<wait>
+
+- offsets: 5524
+  # Villager (in the cave next to Bartevo)
+  gl: |
+    Na farmacia da vila de Avion venden Polymeteral.<wait>
+
+- offsets: 57bd
+  # Hapsby
+  gl: |
+    Saúdos. Son o robot piloto Hapsby. Grazas por rescatarme.<wait more>
+    Axudareite a manexar calquera nave espacial da marca Luveno.<wait>
+
+- offsets: 57e0
+  gl: |
+    Atopaches un Aerodeslizador.<wait more>
+    Hapsby reparou as pezas estragadas, ¡así que agora xa o podes usar!<wait>
+
+
+# ************
+# *** Lore ***
+# ************
+
+- offsets: 5139
+  # Villager
+  gl: |
+    Esta é a vila de Lore. Ben, ou iso era antes da corrupción de Lashiec.<wait more>
+    Como podes ver, agora é terra erma.<wait>
+
+
+- offsets: 5119
+  # Villager
+  gl: |
+    ¿Oíches falar dunha xoia chamada Ollo de Carbúnculo?<wait more>
+    Din que a garda un dragón en Casba.<wait more>
+    ¿Para que querería un dragón unha xoia?<wait>
+
+
+- offsets: 511f
+  # Villager
+  gl: |
+    Oe, xa que estás por aquí, deberías visitar Avion.<wait more>
+    É unha vila pequena coma esta, na punta occidental da illa.<wait>
+
+- offsets: 5125
+  # Villager
+  gl: |
+    ¿Oíches falar das árbores de Laerma?<end>
+
+- offsets: 512e
+  # Villager (no to previous question)
+  gl: |
+    Oín dicir que a meseta de Altiplano, en Dezoris, está totalmente cuberta delas.<wait>
+
+- offsets: 5113
+  # Villager. In the Japanese version, the second half is cut off; this was fixed in the US version.
+  gl: |
+    ¿Vas derrocar a Lashiec? ¡Xa era hora de que alguén o fixese!<wait more>
+    Pero non é un rival doado. A súa maxia negra pode destruírte.<wait more>
+    Oín que certos cristais poden protexerte contra esa maxia.<wait more>
+    Aínda que é só un rumor. Non vaias dicindo que cho dixen eu.<wait>
+
+# *************
+# *** Abion ***
+# *************
+
+- offsets: 513f
+  # Villager
+  gl: |
+    Esta vila chámase Avion.<wait>
+
+- offsets: 5145
+  # Villager
+  gl: |
+    ¡A man malvada de Lashiec chegou tamén a esta vila! Por favor, ¡tes que detelo!<wait>
+
+- offsets: 514b
+  # Villager
+  gl: |
+    Hai pouco mudouse aquí un tipo ben estraño. Din que experimenta con animais.<wait more>
+    ¡E esa pota rara! Anda sempre con ela apertada contra o peito.<wait more>
+    Teño un mal presentimento con el.<wait>
+
+- offsets: 5151
+  # Villager
+  gl: |
+    Gustaríame viaxar polo espazo algún día.<wait>
+
+- offsets: 5157
+  # Villager
+  gl: |
+    O noso novo veciño si que sabe moito de animais.<wait more>
+    Contoume unha cousa ben estraña sobre os Gatos de Musk.<wait more>
+    Di que, se comen un certo froito, ¡vólvense xigantes e poden voar!<wait>
+
+- offsets: 4c54
+  # Mad Doctor
+  gl: |
+    ¡Aquí, michiño, michiño! ¡Ven aquí!<end>
+
+- offsets: 4c75
+  # Mad Doctor (yes to previous question)
+  gl: |
+    Ho ho, ¡que divertido! ¿Quen é o seguinte?<wait>
+
+- offsets: 4c7a
+  # Mad Doctor (no to previous question or if Myau is already dead)
+  gl: |
+    ¡Dixen que veñas AQUÍ!<wait>
+
+# *************
+# *** Skray ***
+# *************
+
+- offsets: 5238
+  # Townsperson
+  gl: |
+    Benvidos a Skray, ¡o lugar máis cálido de Dezoris! Vai bastante frío aí fóra, ¿non si?<wait>
+
+- offsets: 523e
+  # Townsperson
+  gl: |
+    Case todos os inmigrantes de Palma vivimos aquí en Skray. Non estamos feitos para o frío.<wait>
+
+- offsets: 5244
+  # Townsperson
+  gl: |
+    Son novo en Dezoris, así que aínda non o coñezo moito. Deberías falar cos nativos.<wait more>
+    Eu aínda non fun, pero moitos deles viven nunha aldea nas montañas do norte.<wait>
+
+- offsets: 524a
+  # Townsperson
+  gl: |
+    Derrocar a Lashiec, ¿non si? Vas precisar unha espada, un machado, un escudo e unha armadura feitos de Laconia.<wait more>
+    A Laconia é o material máis poderoso de Algol, eu non usaría nada menos ca iso.<wait more>
+    Rezarei pola túa seguridade. Todos o faremos.<wait>
+
+- offsets: 5250
+  # Townsperson
+  gl: |
+    A Laconia é máis ca forte, é sagrada. As armas feitas con ela teñen poderes divinos.<wait more>
+    Lashiec sábeo, por suposto. ¡Por iso as agochou por todo o sistema de Algol! ¡Ten medo!<wait>
+
+
+- offsets: 5256
+  # Townsperson
+  gl: |
+    Dezoris é basicamente un cubo de xeo xigante. É un gran cambio fronte aos campos verdes de Palma.<wait>
+
+- offsets: 525c
+  # Townsperson
+  gl: |
+    Non todas as montañas de xeo son tan resistentes como parecen, algunhas partes creban facilmente.<wait>
+
+- offsets: 5262
+  # Townsperson
+  gl: |
+    A zona arredor da meseta de Altiplano está rodeada de montañas de xeo.<wait>
+
+- offsets: 5268
+  # Townsperson
+  gl: |
+    Este planeta ten un eclipse solar cada cen anos.<wait more>
+    Unha chama acesa durante un eclipse chámase Facho do Eclipse.<wait more>
+    Os dezorianos nativos cren que os Fachos do Eclipse teñen poder divino.<wait>
+
+- offsets: 526e
+  # Townsperson
+  gl: |
+    As forzas profanas coas que se involucraron Lashiec e os seus foron demasiado lonxe.<wait more>
+    ¡Todos os cadáveres da morgue de Guaran volveron á vida! ¡É grotesco!<wait>
+
+
+# ***********
+# *** Uzo ***
+# ***********
+
+- offsets: 515d
+  # Villager
+  gl: |
+    Esta é a Vila de Uzo, en Motavia.<wait>
+
+- offsets: 5163
+  # Villager
+  gl: |
+    ¿Formigas León? ¡Non hai problema! Podes pasar cun LandMaster xusto por riba delas.<wait>
+
+- offsets: 5169
+  # Villager
+  gl: |
+    Ao sur de Uzo hai unha vila chamada Casba.<wait>
+
+- offsets: 516f
+  # Villager
+  gl: |
+    Un dragón está agochado dentro da Cova de Casba. ¡Din que ten unha xoia incrustada na cabeza!<wait>
+
+- offsets: 5194
+  # Villager
+  gl: |
+    ¿Oíches falar dunha capa chamada Capa de Fray? <wait more>
+    Polo que teño oído, é moi lixeira, pero ten un poder de protección excelente.<wait>
+
+- offsets: 5175
+  # Villager
+  gl: |
+    ¿Oíches falar da Frauta Calmante?<end>
+
+- offsets: 5133,517e,54d9,54fe
+  # Villager (yes to previous question)
+  # Lore villager (yes to question about Laerma Tree)
+  # Triada prisoner (yes to question about Hapsby)
+  # Triada prisoner (no to request to talk)
+  gl: |
+    Oh.<wait more>
+    Moi ben.<wait>
+
+- offsets: 518e
+  # Villager (no to previous question)
+  gl: |
+    Ben, isto é un segredo, pero enterrei unha nos arredores da vila de Gothic.<wait more>
+    ¡Non llo digas a ninguén!<wait>
+
+
+# Soothe Flute stuff
+- offsets: 24d6
+  # Use Soothe Flute outside a battle
+  gl: |
+    Os sons derretenche o corazón.<wait>
+
+- offsets: 24eb
+  gl: |
+    <Article><monster> ouviu o son da frauta e acalmouse.<delay>
+
+
+# *************
+# *** Casba ***
+# *************
+
+- offsets: 519a
+  # Villager
+  gl: |
+    Esta é a vila de Casba.<wait>
+
+- offsets: 51a0
+  # Villager
+  gl: |
+    ¡Hai un dragón vivindo na cova de Casba! ¡Teño tanto medo!<wait>
+
+- offsets: 51ac
+  # Villager
+  gl: |
+    Nunha vila rodeada de gas, a xente conta a historia dun escudo lexendario.<wait more>
+    Din que hai moito tempo un home chamado Perseo usouno para enfrontarse a un monstro.<wait>
+
+- offsets: 51b2
+  # Villager
+  gl: |
+    ¡Ao oeste do lago vin ese terrible gas velenoso, coma unha néboa, espallándose por todas partes!<wait more>
+    Fagas o que fagas, ¡queda lonxe de alí!<wait>
+
+- offsets: 51b8
+  # Villager
+  gl: |
+    ¿Sabes o que é un Aerodeslizador?<end>
+
+- offsets: 51cb
+  # Villager (yes to previous question)
+  gl: |
+    ¡Así que sabes a ferralla que son! Merquei un na cidade de Shion, en Palma.<wait more>
+    Avariouse, así que abandoneino en Bartevo. Non me estraña que xa non os vendan.<wait>
+
+- offsets: 51c1
+  # Villager (no to previous question)
+  gl: |
+    Oh, ¡son marabillosos! Cando funcionan, claro.<wait more>
+    Poden deslizarse con suavidade por riba da auga.<wait>
+
+
+# **************
+# *** Drasgo ***
+# **************
+
+- offsets: 51d1
+  # Townsperson
+  gl: |
+    Benvidos a Drasgo, a nosa pequeniña vila que flota no mar.<wait>
+
+- offsets: 51d7
+  # Townsperson
+  gl: |
+    ¡Vaia! Non agardaba ver visitantes por aquí tan axiña.<wait more>
+    Polo menos, non dende que Lashiec prohibiu as viaxes por mar. ¿Como diaños chegastes aquí?<wait>
+
+- offsets: 51dd
+  # Townsperson
+  gl: |
+    Oín dicir que hai unha espada encantada na Torre de Avion.<wait>
+
+- offsets: 51e3
+  # Townsperson
+  gl: |
+    ¡Unha vez vin unha rocha enorme flotando no ceo!<wait>
+
+- offsets: 51e9
+  # ????
+  gl: |
+    ¡Son eu, Choko Oneesan! ¡Sé forte e valente mentres continúas a túa misión!<wait>
+
+- offsets: 51ef
+  # Person inside cave
+  gl: |
+    Vin a esta vila para comprar a Máscara de Gas, precísoa para me protexer do gas velenoso.<wait more>
+    Suponse que por aquí hai unha tenda que a vende, ¡pero non a atopo por ningunha parte!<wait>
+
+- offsets: 51f5
+  # Person inside cave
+  gl: |
+    Esta é unha tenda de obxectos. ¿Que podo facer por ti?<wait more>
+    ...haha, desculpa, ¡só estaba a bromear! ¿Que? Non me mires así.<wait>
+
+- offsets: 5201
+  # GasClear salesman
+  # <number> is always 1000.
+  gl: |
+    Aposto a que te sorprende atopar unha tenda nun lugar coma este, ¿eh?<wait more>
+    As Máscaras de Gas custan <number> mesetas cada unha. Bastante baratas, ¿non? ¿Queres unha?<end>
+
+- offsets: 5226
+  # GasClear salesman (yes to previous question)
+  gl: |
+    Grazas. ¡Volve cando queiras!<wait>
+
+- offsets: 521d
+  # GasClear salesman (yes to previous question, but don't have enough money)
+  # Note: In the Japanese version, this one runs into the line below. It was corrected in the Mega Drive version.
+  gl: |
+    ¿Eh? ¿Non tes diñeiro abondo?<wait>
+
+- offsets: 520c
+  gl: |
+    Como queiras. Estarei por aquí se cambias de opinión.<wait>
+
+# *************
+# *** Sopia ***
+# *************
+
+- offsets: 52ca
+  # Villager
+  gl: |
+    Esta vila chámase Sopia. Benvida.<wait more>
+    Alégrome de que puideras atravesar a néboa.<wait>
+
+- offsets: 52d6
+  # The Village Chief
+  # <number> is always 400.
+  gl: |
+    Son o xefe desta vila.<wait more>
+    En Sopia somos moi pobres. A néboa íllanos doutras vilas.<wait more>
+    ¿Poderías darnos <number> mesetas para axudarnos?<end>
+
+- offsets: 52e1
+  # The Village Chief (no to previous question)
+  gl: |
+    Xa vexo. É unha mágoa oír iso. Ohhh...<wait>
+
+- offsets: 52f2
+  # The Village Chief (yes to previous question, but not enough money)
+  gl: |
+    Así que ti tamén es pobre, ¿verdade? Que tempos tan tristes estes.<wait>
+
+- offsets: 5300
+  # The Village Chief (yes to previous question)
+  gl: |
+    Grazas. Se cadra pódoche axudar en agradecemento.<wait more>
+    ¿Imaxino que estás a buscar o Escudo de Perseo? ¿O que usou para matar a Medusa?<wait more>
+    A lenda local di que está na illa do lago, enterrado baixo un cacto.<wait>
+
+- offsets: 5306
+  # Gamer Miki
+  gl: |
+    ¡Ola, son a xogadora Miki-chan! ¿Tes unha Master System?<end>
+
+- offsets: 530f
+  # Gamer Miki (yes to previous question)
+  gl: |
+    ¡Xenial! ¡¿Non é incrible o son FM?!<wait>
+
+- offsets: 5314
+  # Gamer Miki (no to previous question)
+  gl: |
+    ¡¿QUE?!<wait more>
+    ¡Que vergoña! ¡Corre a comprar unha!<wait>
+
+- offsets: 531a
+  # Villager
+  gl: |
+    Antes do goberno opresor de Lashiec, esta aldea era moi rica.<wait>
+
+- offsets: 5320
+  # Villager
+  # Maybe add this hint to other languages. It helps explain a possible 
+  # scenario later where Tajim sees Lutz when he is dead.
+  gl: |
+    ¿Coñeciches a Tajim, o monxe? Vive nas montañas ao sur do lago.<wait more>
+    Din que é o mellor adestrador de combate máxico de todo Algol.<wait more>
+    Tamén din que ve xente morta...<wait>
+
+- offsets: 5326
+  # Villager
+  gl: |
+    Oín dicir que Palma é un planeta moi fermoso. ¿É verdade?<end>
+
+- offsets: 532f
+  # Villager (yes to previous question)
+  gl: |
+    Oh, ¡teño tantas ganas de ir alá!<wait>
+
+- offsets: 5334
+  # Villager (no to previous question)
+  gl: |
+    Oh, interesante. Eu iría a calquera sitio que teña o aire máis limpo.<wait>
+
+- offsets: 5345
+  # Villager (no to request for PelorieMate)
+  gl: |
+    ¡Rañicas!<wait>
+
+
+# *********************
+# *** Tajim’s Cave ***
+# *********************
+
+- offsets: 56b3
+  # Tajim (if you don't have Lutz - which is not possible)
+  # You need either the hovercraft or the land rover to even reach the cave. You can't get either without being able to reach Casba, and the only way to reach Casba on foot is from Uzo, which you can't get to without your own spaceship, which you can't get without being able to reach Gothic, which you can't because the spaceport manhole is inaccessible without Lutz in your party.
+  gl: |
+    ¿E vós quen sodes?<wait more>
+    O meu discípulo, Lutz, está na Cova de Mahal. ¿Coñecédelo?<end>
+
+- offsets: 56bc
+  # Tajim (yes to previous question)
+  gl: |
+    Teño algo que lle debo dicir.<wait more>
+    Por favor, dille que veña verme.<wait>
+
+- offsets: 56c1
+  # Tajim (no to previous question)
+  gl: |
+    Xa vexo. Entón non ten sentido que sigamos falando.<wait>
+
+- offsets: 56c7
+  # Tajim (if you have Lutz)
+  gl: |
+    ¡Ah, Lutz, meu discípulo! Vexo que por fin estás a cumprir o teu destino de derrotar a Lashiec.<wait>
+
+- offsets: 56d3
+  # Tajim (if Lutz is dead)
+  gl: |
+    ...¿Lutz? Oh, xa vexo, está morto. Ti aí, vai revivir a Lutz nunha igrexa e tráeo de volta aquí.<wait>
+
+- offsets: 56d9
+  # Tajim (talking to Lutz)
+  gl: |
+    Ensineiche todo o que sei. Chegou a hora dunha última proba. ¡Un duelo contra min!<wait>
+
+- offsets: 5722
+  # Tajim (if you win) (talking to Lutz)
+  gl: |
+    ¡Fixécheste forte, meu rapaz! Tes todo o poder que precisas para cumprir a túa misión.<wait more>
+    Toma isto. É unha Capa de Fray, o meu agasallo para ti. Protexerá o teu corpo de calquera mal.<wait more>
+    ¡Vai agora! ¡Cumpre o teu destino e trae a paz de volta a Algol!<wait>
+
+- offsets: 571c
+  # Tajim (if you lose) (talking to Lutz)
+  gl: |
+    Precisas máis adestramento, meu rapaz. Volta cando esteas listo. Estareite esperando.<wait>
+
+- offsets: 56a6
+  # Tajim (subsequent visits)
+  gl: |
+    Non hai nada máis que che poida ensinar. ¡Cumpre o teu destino e trae a paz de novo a Algol!<wait>
+
+
+# ****************************
+# *** Native Dezorian Town ***
+# ****************************
+
+# Notes: The truth-telling Dezorians and the lying Dezorians speak different dialects of Japanese. The truth-tellers end their sentences with ZURA, and the liars end theirs with DASU. In this English version, the truth-tellers say verb-affirmative things like ’it does’ and ’you will’ at the ends of sentences, and the liars say truth-affirming things like ’no joke’, ’seriously’, etc. in their sentences.
+# French and Brazilian Portuguese use similar patterns to English.
+# In Catalan, Honest Dezorians speak western dialect, and the liars Majorcan
+# In Spanish, Honest Dezorian speaks like galician, and the liars like people from Murcia
+# In German, honest Dezorians use VOS sentence structure while liars use OVS.
+- offsets: 5274
+  # Honest Dezorian
+  gl: |
+    Eu non me fiaría de ninguén da aldea veciña... son uns mentireiros patolóxicos, iso son.<wait>
+
+- offsets: 527a
+  # Honest Dezorian
+  gl: |
+    A Torre de Corona está ao outro lado das montañas ao norte, si.<wait>
+
+- offsets: 5280
+  # Honest Dezorian
+  gl: |
+    A Cova de Dezoris está ao oeste da Torre de Corona. ¡Saúda os nosos amigos de alí!<wait>
+
+- offsets: 5286
+  # Honest Dezorian
+  gl: |
+    As árbores de Laerma dan uns froitos estraños.<wait more>
+    Chámanse Froitos de Laerma, e son ben saborosos.<wait more>
+    Pero se non os metes nunha Ola de Laconia, murchan.<wait>
+
+- offsets: 528c
+  # Honest Dezorian
+  gl: |
+    ¿Oíches falar de algo chamado Aeroprisma, non si?<end>
+
+- offsets: 529a
+  # Honest Dezorian (no to previous question)
+  gl: |
+    Oín dicir que cun deles podes ver outros mundos.<wait>
+
+- offsets: 5295
+  # Honest Dezorian (yes to previous question)
+  gl: |
+    Gustaríame moito mirar por un algún día.<wait>
+
+- offsets: 52a0
+  # Honest Dezorian
+  gl: |
+    Aquí todo o mundo odia os palmanos.<wait>
+
+- offsets: 52a6
+  # Dishonest Dezorian
+  gl: |
+    A Fonte da Xuventude está dentro da Torre Corona. ¡Xúrocho!<wait>
+
+- offsets: 52b2
+  # Dishonest Dezorian
+  # <number> is always 10.
+  gl: |
+    Hai unha pasaxe secreta no décimo nivel subterráneo da Cova de Dezoris. ¡Non é broma!<wait>
+
+- offsets: 52b8
+  # Dishonest Dezorian
+  gl: |
+    Os Froitos de Laerma son azuis, e usámolos para tinguir a nosa roupa. ¡É verdade!<wait>
+
+- offsets: 52be
+  # Dishonest Dezorian
+  gl: |
+    Podes usar un cristal para facer medrar froitos nunha árbore de Laerma. ¡Podes apostalo!<wait>
+
+- offsets: 52c4
+  # Dishonest Dezorian
+  gl: |
+    Nesta aldea todos os palmanos son benvidos. ¡En serio!<wait>
+
+- offsets: DishonestDezorianFix
+  # Dishonest Dezorian
+  # We add a script entry here. The original game accidentally uses an entry from Sopia.
+  gl: |
+    Os veciños da aldea do lado minten. ¡De verdade!<wait>
+
+# ********************
+# *** Dezoris Cave ***
+# ********************
+
+- offsets: 5815
+  # Dungeon Southwest of Corona Tower
+  # Dishonest Dezorian
+  gl: |
+    Ten coidado máis adiante. Deberías virar á esquerda na bifurcación do camiño.<wait>
+
+# ********************
+# *** Corona Tower ***
+# ********************
+
+- offsets: 57fd,5803
+  # Dezorian
+  # (Also in Guaran Morgue)
+  gl: |
+    ¿Por que viñeches aquí? Non te metas en problemas, ¿oíches?<wait>
+
+- offsets: # Unused
+  gl: |
+    Teño un mal presentimento sobre isto.<wait>
+
+- offsets: 592d
+  # Dezorian
+  gl: |
+    Eu non che dixen nada, pero...<wait more>
+    Lord Lashiec teme o cristal que garda Damoa, o adiviño.<wait more>
+    Debe de haber algún segredo nel.<wait>
+
+- offsets: 5661
+  # Torchbearer
+  gl: |
+    ¿Ves esta chama na miña man? Este é o Facho do Eclipse.<wait more>
+    Este é o lume sagrado do eclipse centenario.<wait more>
+    É fermoso, sagrado e moi valioso.<wait more>
+    Quizais estaría disposto a desprenderme dun pouco del a cambio de, digamos...<wait more>
+    ...un cristal de dragón. ¿Que me dis?<end>
+
+- offsets: 5684
+  # Torchbearer (yes to previous question, if you have the Carbuncle Eye)
+  gl: |
+    Excelente. Aquí tes, pois.<wait>
+
+- offsets: 566c
+  # Torchbearer (no to previous question)
+  gl: |
+    ¿Non o queres? ¿Entón para que viñeches ata aquí?<wait>
+
+- offsets: 568a
+  # Torchbearer (yes to previous question but no Carbuncle Eye)
+  gl: |
+    ¡Non tes ningunha xoia! ¡Non sexas parva!<wait>
+
+# *************************
+# *** Aeroprism Dungeon ***
+# *************************
+
+- offsets: 5933
+  # Otegami Chie-chan
+  gl: |
+    ¡Son Otegami Chie-chan, de Sega! Grazas por todas as vosas cartas.<wait more>
+    Por favor, dicídenos que vos parece este xogo. Temos moitas ganas de saber de vós.<wait more>
+    Velaquí vai un consello. ¡Ide ao punto máis alto de Palma e erguede o Aeroprisma cara ao ceo!<wait>
+
+
+# *************************
+# *** Altiplano Plateau ***
+# *************************
+
+- offsets: 2693,26e5
+  # Also used for the Aeroprism later...
+  gl: |
+    <player> ergueu <article><item> por riba da cabeza.<delay>
+
+- offsets: 26d0
+  # After using the Eclipse Torch on the Laerma tree, if you have a Laconian Pot
+  gl: |
+    <player> colleu algúns Froitos de Laerma e púxoos na Ola de Laconia.<wait>
+
+- offsets: 26c4
+  # After using the Eclipse Torch on the Laerma tree, if you don't have a Laconian Pot
+  gl: |
+    <player> colleu algúns Froitos de Laerma, ¡pero murcharon decontado!<wait>
+
+
+# *******************
+# *** Avion Tower ***
+# *******************
+- offsets: 552a
+  gl: |
+    Agora sería un bo momento para dar a volta e volver á casa.<wait>
+
+# **************************
+# *** Baya Marlay Prison ***
+# **************************
+
+- offsets: 55f5
+  # Prisoner
+  gl: |
+    ¿Viñestes axudarme a escapar?<wait>
+
+- offsets: 55fb
+  # Prisoner
+  gl: |
+    ¿Destruír a Lashiec? Iso é imposible. Non podes matar a quen non pode morrer.<wait>
+
+- offsets: 5601
+  # Prisoner
+  gl: |
+    ¡Imos acabar todos como sacrificios para Lashiec!<wait>
+
+- offsets: 582d
+  # Prisoner (Dezorian)
+  gl: |
+    ¿Conseguiches a armadura en Guaran?<end>
+
+- offsets: 583b
+  # Prisoner (no to previous question)
+  gl: |
+    Podes atopala ao outro lado dunha trampa.<wait>
+
+- offsets: 5836
+  # Prisoner (yes to previous question)
+  gl: |
+    Vaia, ¡es incrible!<wait>
+
+- offsets: 5607
+  # Prisoner
+  gl: |
+    Lashiec é máis perigoso do que a maioría da xente cre.<wait more>
+    ¡Os que o desafiaron acabaron coa alma arrebatada pola súa maxia!<wait>
+
+- offsets: 560d
+  # Prisoner
+  gl: |
+    Hai unha torre no alto do outeiro de Baya Marlay. Pregúntome... ¿que segredos haberá dentro?<wait>
+
+- offsets: 5613
+  # Prisoner
+  gl: |
+    Mellor que non sigas por aquí, hai un garda de seguridade máis adiante.<wait>
+
+- offsets: 55c5
+  # Robot Police (yes to previous question, have one)
+  gl: |
+    Isto é unha falsificación. ¿De onde a sacaches?<wait more>
+    Ben, dende logo escolliches o mellor lugar para que te pechen. Ven comigo.<wait>
+
+- offsets: 5619
+  # Prisoner
+  gl: |
+    Oh, así que a ti tamén te pecharon aquí. Que triste.<wait more>
+    Claro que hai un xeito de saír de aquí. Pero ¿para que?<wait more>
+    A vida é moito menos complicada aquí.<wait>
+
+
+# *************************
+# *** Baya Marlay Tower ***
+# *************************
+
+- offsets: 5597
+  gl: |
+    ¿Viñestes aquí buscando a torre de Baya Marlay?<end>
+
+- offsets: 55a0
+  # (yes to previous question)
+  gl: |
+    ¡Entón seredes destruídos!<wait>
+
+- offsets: 55a5
+  # (no to previous question)
+  gl: |
+    Entón deberías dar media volta.<wait>
+
+# Damoa the Fortuneteller
+
+- offsets: 5530
+  gl: |
+    ¡Son Damoa, o mellor vidente do mundo!<wait more>
+    ¿Cres nos meus poderes de adiviñación?<end>
+
+- offsets: 5541,5552,5563
+  # (yes to previous question)
+  gl: |
+    Ben. Moi ben.<wait>
+
+- offsets: 553b
+  # (no to previous questions or most of the following)
+  gl: |
+    ¿Que dixeches? ¡Que descaro! ¡Fóra de aquí agora mesmo!<wait>
+
+- offsets: 5547
+  gl: |
+    Sinto que estás a buscar algo, ¿verdade?<end>
+
+- offsets: 5558
+  gl: |
+    Sinto que buscas a Alex Ossale, ¿verdade?<end>
+
+- offsets: 5569
+  gl: |
+    Todo o que digo é certo. ¿Entendido?<end>
+
+- offsets: 5574
+  # (yes to last question)
+  gl: |
+    Entón quizais deberías volver máis tarde.<wait>
+
+- offsets: 557a
+  gl: |
+    ¿Desáfiasme?<end>
+
+- offsets: 5585
+  # (no to final question)
+  gl: |
+    ¿Así que é iso? ¡Moi ben! Amosas un gran potencial. Recompensareite con este cristal.<wait>
+
+- offsets: 2711
+  # (Use Aeroprism)
+  gl: |
+    O castelo aéreo ilusorio revelouse no ceo.<wait>
+
+- offsets: 2752
+  # (Use Laerma Berries)
+  gl: |
+    Myau comeu os Froitos de Laerma.<wait>
+
+# ******************************
+# *** Myau’s Transformation ***
+# ******************************
+
+- offsets: 471b
+  gl: |
+    Cando Myau mastigou os Froitos de Laerma, unha febre apoderouse del e unha luz deslumbrante envolveu o seu corpo.<wait>
+
+- offsets: 4726
+  # This line has a typo: it should be ハバタイテ, not ハバテイテ.
+  # Please note that the kanji rendition below fixes this mistake.
+  gl: |
+    E entón, nun instante, ¡transformouse nunha fermosa besta con ás enormes!<line><line>
+    Myau bateu as ás con orgullo para que todos o vexan.<wait>
+
+
+- offsets: 14cc
+  # (If Myau dies in the Gold Dragon battle and other characters are still alive)
+  # Note: Alisa may not be alive, and there may be only one other left alive.
+  # Previous line will have been "Myau died." so you can assume that context.
+  gl: |
+    Os seus compañeiros foron lanzados do seu lombo, caendo polo ceo cara á morte.<wait>
+
+
+# **********************************
+# *** The Illusionary Aerocastle ***
+# **********************************
+
+- offsets: ScriptAerocastleDots # was $5361
+  # Old Man
+  gl: |
+    .........<wait>
+
+- offsets: ScriptAerocastleFreeTranCarpet
+  # This is used in place of the above in a rare situation where you can't get off the Aerocastle otherwise
+  gl: |
+    Hmm, ¿non hai xeito de baixar? Toma, podes quedar co meu <item>.<wait>
+
+- offsets: 51a6
+  # Old Man (also said by an old man in Casba)
+  gl: |
+    Nesta masmorra hai máis do que os vosos ollos poden ver, parvos.<wait>
+
+- offsets: 5367
+  # Old Man
+  gl: |
+    Desafiade o Rei Lashiec á vosa conta e risco.<wait>
+
+- offsets: 5738
+  # Shadow Warrior
+  gl: |
+    Sei por que estades aquí. Estiven observándovos de preto. A vosa patética viaxe remata aquí.<wait>
+
+- offsets: 5749
+  # Shadow Warrior
+  gl: |
+    Eu só son o guerreiro sombra de Lashiec. Non conseguistes nada derrotándome.<wait more>
+    O Rei Lashiec non pode morrer. O seu poder desafía a comprensión. Viñestes aquí para morrer.<wait>
+
+- offsets: 576a
+  # LaShiec
+  # The party may only be Tylon who can't do magic, but it's unlikely.
+  gl: |
+    Ah, sodes vós. Por fin chegastes. Debedes de sentirvos moi satisfeitos.<wait more>
+    Aqueles aos que sirvo concedéronme a inmortalidade. O meu poder xa non ten límites. Son un deus.<wait more>
+    ¿E vós que tedes? ¿Armas? ¿Maxia? ¿De verdade esperabades derrotarme?<end>
+
+- offsets: 5773
+  # LaShiec (yes to previous question)
+  gl: |
+    Entón esperemos que sexades un sacrificio digno.<wait>
+    
+- offsets: 5778
+  # LaShiec (no to previous question)
+  gl: |
+    ¡Non teño tempo para xogos! Vinde, que vos amosarei o que hai máis aló desta vida.<wait>
+
+- offsets: 5789
+  # (Defeat LaShiec)
+  gl: |
+    Quizais destruístes este corpo, ¡pero eu nunca morrerei de verdade! ¡Volverei vivir!<line><line><line><line>
+    <wait more>
+    Lord Lashiec caeu. O último desexo de Nero cumpriuse. Unha nova era comezou en Algol.<wait more>
+    ¡O único que queda por facer é volver onda o Gobernador Xeral en Paseo!<wait>
+
+
+# **************
+# *** Ending ***
+# **************
+
+- offsets: 58bd
+  # If Alisa died during the final boss fight
+  gl: |
+    Entón Alisa oíu a voz de Nero, dende algún lugar afastado.<wait more>
+    ‘Non te rendas, Alisa. Chegaches tan lonxe.’<wait more>
+    O seu espírito reviviu.<wait>
+
+- offsets: 58e1
+  # Governor-General (to Alisa)
+  gl: |
+    Oh, meu Deus. Por favor, perdoádeme. A miña mente e o meu corpo estaban controlados por unha forza maligna.<wait more>
+    ¡Conseguístelo! ¡Salvastes Algol! A historia repetirá os vosos nomes, sempre.<wait more>
+    Lashiec xa non existe, a súa terrible fortaleza foi destruída. Por fin pode volver a paz.<wait more>
+    E xusto a tempo. Temo que se tardásedes máis, teriámolo perdido todo.<wait more>
+    Alisa. Hai algo que debo contarche. Un segredo que gardei para salvarche a vida.<wait more>
+    Alisa... o teu pai era Aures Landeel, o rei de Algol. A coroa é túa por sangue.<wait more>
+    Algol está sen líder. ¿Sucederás ao teu pai e ocuparás o teu lugar como nosa raíña?<end>
+
+- offsets: 5849,58ea
+  # Governor-General (yes to previous question)
+  gl: |
+    Entón tes a miña lealdade eterna. ¡Viva a nova Raíña de Algol, Alisa Landeel!<wait>
+
+- offsets: 58ef
+  # Governor-General (no to previous question)
+  gl: |
+    Entendo. Non tentarei convencerte. Se cambias de idea, Algol sempre che dará a benvida.<wait>
+
+# ********************
+# *** Ending Scene ***
+# ********************
+
+- offsets: 47da
+  gl: |
+    Pouco a pouco, o ceo aclarou. Os monstros retiráronse. A paz volveu.<end>
+
+- offsets: 47e3
+  gl: |
+    Unha brisa fresca e suave rodea agora Baya Marlay.<end>
+
+- offsets: 47ec
+  gl: |
+    Pero ¿sabe a brisa das dificultades que pasaron?<end>
+
+
+# This text tries to be centred so it needs quotes around the spaces.
+# Width = 29 so leading space = (29 - length) / 2
+
+- offsets: 4800
+  gl: |
+               Alisa,<delay>
+
+- offsets: 480b
+  gl: |
+               Tylon,<delay>
+
+- offsets: 4816
+  gl: |
+                Lutz,<delay>
+
+- offsets: 4821
+  gl: |
+               e Myau.<delay>
+
+- offsets: 482c
+  gl: |
+    Aínda que as lembranzas destes tempos escuros se desvanezan, estes catro nomes permanecerán nos corazóns da xente de Algol para sempre.<delay>
+
+
+# ****************************
+# *** Battle/menu dialogue ***
+# ****************************
+
+- offsets: 13a4
+  # In battle, enemy dodges attack
+  gl: |
+    <Article><monster> esquivou o ataque de <player>.<delay>
+
+- offsets: 1497
+  # In battle, player dodges attack
+  gl: |
+    <player> esquivou o ataque <do><monster>.<delay>
+
+- offsets: 1a96
+  # In battle, chose "talk"
+  gl: |
+    <player> falou con <article><monster>.<end>
+
+- offsets: 1ac0,1ca4
+  gl: |
+    <Article><monster> respondeu,<delay>
+
+- offsets: 1ab7
+  gl: |
+    <Article><monster> non entendeu.<delay>
+
+- offsets: 1b27
+  gl: |
+    <Article><monster> bloqueou a fuga.<delay>
+
+- offsets: 20cd,20fa,2168,21cb,21fd,22ac
+  # Used in a bunch of places...
+  gl: |
+    A maxia de <player> non tivo ningún efecto.<delay>
+
+- offsets: # unused
+  gl: |
+    A maxia <do><monster> non tivo ningún efecto.<delay>
+
+- offsets: 1ffa
+  gl: |
+    Un muro máxico invisible ergueuse diante dos vosos ollos.<delay>
+
+- offsets: 1492
+  gl: |
+    O ataque <do><monster> foi desviado polo muro máxico.<delay>
+
+- offsets: 14f9,15d3,1637
+  gl: |
+    A maxia <do><monster> foi desviada polo muro máxico.<delay>
+
+- offsets: 1458
+  gl: |
+    A parede invisible volveuse ineficaz.<delay>
+
+- offsets: 1fbc
+  gl: |
+    Restaurouse a enerxía de <player>.<delay>
+
+- offsets: 1552
+  gl: |
+    Restaurouse a enerxía <do><monster>.<delay>
+
+- offsets: 20d3
+  gl: |
+    A maxia inmobiliza <article><monster>.<delay>
+
+- offsets: 151f
+  gl: |
+    A maxia inmobiliza <player>.<delay>
+
+- offsets: 12db
+  gl: |
+    <player> non se pode mover.<delay>
+
+- offsets: 140c
+  gl: |
+    <Article><monster> non se pode mover.<delay>
+
+- offsets: 12d6
+  gl: |
+    <player> liberouse.<delay>
+
+- offsets: 1407
+  gl: |
+    <Article><monster> liberouse.<delay>
+
+- offsets: 2132
+  gl: |
+    <player> sentiu un gran aumento de enerxía.<delay>
+
+- offsets: 1574
+  gl: |
+    <Article><monster> sentiu como o seu corpo se enchía de forza.<delay>
+
+- offsets: 216f
+  gl: |
+    <Article><monster> asustouse e recuou.<delay>
+
+- offsets: 210d
+  gl: |
+    <Article><monster> sorpréndese coa velocidade da fuxida.<delay>
+
+- offsets: 21ad
+  gl: |
+    Non hai ningunha trampa.<wait>
+
+- offsets: 219f,21b2
+  gl: |
+    ¡Por pouco! <player> detecta e retira a trampa.<wait>
+
+- offsets: 23e6,23f5,240b,2441,2476,24b0,24c5,2529,2548,2575,265a,2683,2775,27b1,27df,280c
+  # Used in a lot of places!
+  gl: |
+    <player> usa <article><item>.<delay>
+
+- offsets: 136e
+  gl: |
+    Alguén usou <article><item>.<wait>
+
+- offsets: 2883, ScriptPlayerEquippedItem
+  gl: |
+    <player> equipa <article><item>.<end>
+
+- offsets: 28cc
+  gl: |
+    <player> tira <article><item>.<wait>
+
+- offsets: 20ff,23ec,2554,2582,2677,2803
+  gl: |
+    Pero non ten ningún efecto.<delay>
+
+- offsets: 2418,242a,244c,245e,2486
+  gl: |
+    Pero <article><item> non serve de nada aquí.<wait>
+
+- offsets: 2304
+  gl: |
+    O grupo non pode baixar aquí.<wait>
+
+- offsets: 2438,246d
+  gl: |
+    O grupo sobe <ao><item>.<delay>
+
+- offsets: 2311
+  gl: |
+    O grupo baixa <do><item>.<delay>
+
+- offsets: 2402,2569,26af,2701,2816
+  gl: |
+    Pero non pasou nada.<delay>
+
+- offsets: # unused
+  gl: |
+    Os ollos <do><monster> están en branco.<delay>
+
+- offsets: 2505,2597,25f9,26f1,2742,27a2
+  gl: |
+    Pero agora non parece ser o momento de facer iso.<delay>
+
+- offsets: 24ff,2514,258b,25ed,264b,2733,2793
+  gl: |
+    <player> sacou <article><item>.<delay>
+
+- offsets: 251a,279d,25aa,2651
+  # 251a = use SearchLight when not in a dungeon (or a battle)
+  # 279d = use Compass when not in a dungeon (or a battle)
+  # We add 25aa, 2651 here:
+  # 25aa = use Alsuline in the wrong place, original shows af1e = "There doesn’t seem to be anything particularly unusual here."
+  # 2651 = use Dungeon Key, Miracle Key outside a dungeon, original shows af1e = "There doesn’t seem to be anything particularly unusual here."
+  # Note: this was originally ‘It doesn’t look particularly broken.’
+  # This translation takes the verb KOWARERU to mean ‘to be begged’
+  gl: |
+    Iso non fai falta agora mesmo.<wait>
+
+- offsets: 112c
+  gl: |
+    Está escuro coma boca de lobo. Non podes avanzar.<wait>
+
+- offsets: 27c3
+  gl: |
+    Agora miras cara ao leste.<wait>
+
+- offsets: 27cf
+  gl: |
+    Agora miras cara ao oeste.<wait>
+
+- offsets: 27bc
+  gl: |
+    Agora miras cara ao norte.<wait>
+
+- offsets: 27ca
+  gl: |
+    Agora miras cara ao sur.<wait>
+
+- offsets: 2611
+  # Using Polymeteral in the wrong place
+  gl: |
+    Caramba, isto fede.<wait>
+
+- offsets: 2276,228e
+  # Using the Telepathy Ball or Lutz's Telepathy spell in front of a pitfall
+  gl: |
+    <player> tivo un moi mal presentimento.<wait>
+
+- offsets: 2269,2271,2289
+  # Using either of the above if not in front of a pit
+  gl: |
+    <player> non sentiu nada.<wait>
+
+- offsets: 269f
+  # Use Eclipse Torch on a monster
+  gl: |
+    <Article><monster> viu a chama vermella e paralizouse de medo.<delay>
+
+- offsets: 273d
+  # Use Laerma Berries in the wrong place
+  # Comes immediately after "<player> took out the <item>."
+  # May not be Alisa.
+  gl: |
+    Ninguén ten fame agora, así que volveunas gardar.<wait>
+
+- offsets: 277b
+  # Trying to use Hapsby in battle
+  gl: |
+    Hapsby abaneou a cabeza.<wait>
+
+- offsets: 2784
+  # Trying to use Hapsby outside of battle
+  gl: |
+    Hapsby ten a cabeza moi dura.<wait>
+
+- offsets: 281b
+  gl: |
+    Este obxecto sempre está activo. Non fai falta usalo.<wait>
+
+- offsets: 218d,2195,299f,2a2e,579d
+  # 218d = untrap not in dungeon
+  # 2195 = untrap with no chest
+  # 25aa = use Alsuline in the wrong place, changed to adad
+  # 2651 = use Dungeon/Mracle Key outside dungeon, also changed to adad
+  # 299f = search (from menu)
+  # 2a2e = search (?)
+  # 579d = search in "rooms" when you can't get the hidden item (already have it, or need to unlock it)
+  gl: |
+    Non parece haber nada fóra do normal aquí.<wait>
+
+- offsets: 2a15,2a9b
+  gl: |
+    Atopastes <article><item>.<wait>
+
+- offsets: 21d9,22b5
+  gl: |
+    O teu corpo volveuse estrañamente lixeiro.<delay>
+
+- offsets: 2248
+  gl: |
+    <player> reviveu.<wait>
+
+- offsets: 1b45,1f21
+  gl: |
+    Tylon non pode usar maxia.<delay>
+
+- offsets: 1b9e,1f1c
+  gl: |
+    <player> aínda non sabe ningún feitizo.<delay>
+
+- offsets: 28a3, ScriptPlayerCantEquipItem
+  gl: |
+    <player> non pode equipar <article><item>.<wait>
+
+- offsets: 283e
+  gl: |
+    Non fai falta equipar este obxecto.<wait>
+
+- offsets: 1872
+  # <number> is always >1
+  gl: |
+    Gañaches <number> puntos de experiencia.<wait>
+
+- offsets: 18f3
+  gl: |
+    <player> subiu de nivel.<wait>
+
+- offsets: 1910
+  gl: |
+    <player> aprendeu un novo feitizo.<wait>
+
+- offsets: 17ff
+  gl: |
+    <Article><monster> tiña un cofre do tesouro.<end>
+
+- offsets: 6c6e
+  gl: |
+    Atopaches un cofre do tesouro.<end>
+
+- offsets: 2a37
+  gl: |
+    ¿Queres abrilo?<end>
+
+- offsets: ChestMesetasPlural # Was 2a8c
+  gl: |
+    Había <number> mesetas dentro.<wait>
+
+- offsets: ChestMesetasSingular
+  # Not in the original
+  gl: |
+    Só había <number> meseta dentro.<wait>
+
+- offsets: 2a73
+  gl: |
+    Está baleiro.<wait>
+
+- offsets: 2918
+  gl: |
+    Non podes levar nada máis. ¿Queres descartar algo?<end>
+
+- offsets: 2938
+  gl: |
+    ¿Que obxecto queredes descartar?<end>
+
+- offsets: 296a
+  # this runs into the next one...
+  gl: |
+    Descartastes <article><item>...<end>
+
+- offsets: 297d
+  gl: |
+    ...e conseguistes <article><item>.<wait>
+
+- offsets: 2923
+  gl: |
+    ¿Queredes abandonar <article><item>?<end>
+
+- offsets: 292e
+  gl: |
+    Abandonastes <article><item>.<wait>
+
+- offsets: 28c3,295d
+  gl: |
+    ¡Non podes descartar <article><item>!<wait>
+
+- offsets: 1ba7,1f2d
+  gl: |
+    Non tedes puntos de maxia suficientes.<delay>
+
+- offsets: 2236
+  gl: |
+    <player> aínda vive.<delay>
+
+- offsets: 17ea
+  #<wait> because else you can't read it when you defeat Dark Force...
+  gl: |
+    Derrotastes <article><monster>.<wait>
+
+- offsets: 14a6,15e4,1648,4c69,590f
+  gl: |
+    <player> morreu.<delay>
+
+- offsets: 19f7,2b0f
+  # Selecting a player from the menu when they are dead, to do something like heal them.
+  gl: |
+    <player> xa morreu.<delay>
+
+- offsets: 1786
+  gl: |
+    Alisa e os seus compañeiros foron aniquilados.<wait>
+
+- offsets: 178c
+  gl: |
+    As esperanzas de Alisa esvaecéronse en van ante a ambición de Lashiec.<wait more>
+    A viaxe remata aquí.<wait>
+
+# **************
+# *** Hapsby ***
+# **************
+
+- offsets: 5959
+  gl: |
+    ¿A onde che gustaría ir?<end>
+
+- offsets: 5995
+  gl: |
+    ¿Gustaríache ir a Skray, en Dezoris?<end>
+
+- offsets: 5990
+  gl: |
+    ¿Gustaríache ir a Uzo, en Motavia?<end>
+
+- offsets: 598a
+  gl: |
+    ¿Gustaríache ir a Gothic, en Palma?<end>
+
+- offsets: 5980
+  gl: |
+    Isto É Skray.<end>
+
+- offsets: 597b
+  gl: |
+    Isto É Uzo.<end>
+
+- offsets: 5975
+  gl: |
+    Isto É Gothic.<end>
+
+- offsets: # Unused...
+  gl: |
+    ¡Alá imos!<delay>
+
+# *************
+# *** Shops ***
+# *************
+
+- offsets: 2d1c
+  gl: |
+    Benvida á tenda de armaduras. ¿Pódoche axudar?<end>
+
+- offsets: 2d27,2d89,2e46,537e
+  gl: |
+    Cóidate, volve vernos pronto.<wait>
+
+- offsets: 2d38
+  gl: |
+    ¿Que che podo ofrecer hoxe?<end>
+
+- offsets: 2d7e
+  gl: |
+    Que aproveite. ¿Algo máis?<end>
+
+- offsets: 2d98,539c
+  gl: |
+    Non podedes cargar con nada máis. Volvede cando poidades.<wait>
+
+- offsets: 2deb
+  gl: |
+    Esta é unha farmacia. ¿Podo axudarvos con algo?<end>
+
+- offsets: 2df4
+  gl: |
+    Benvidos á tenda de ferramentas. ¿En que vos podo axudar?<end>
+
+- offsets: 2e0d
+  gl: |
+    ¿Que tedes?<end>
+
+- offsets: 2e4f
+  # No item in the game sells for exactly 1 Meseta.
+  gl: |
+    Hmm, ¿<article><item>? ¿Que tal <number> mesetas?<end>
+
+- offsets: 2e66
+  gl: |
+    ¡Marabilloso! ¿Tedes algo máis para min?<end>
+  
+- offsets: 2e3d
+  # Trying to sell an important item (with 0 selling price in tabel at $B82F)s
+  gl: |
+    Iso virá ben máis adiante.<wait>
+  
+- offsets: 2bc0,2d9d,4d88,538f
+  gl: |
+    Parece que non tedes cartos abondo.<line>
+    Volvede máis tarde.<wait>
+
+
+# ****************
+# *** Hospital ***
+# ****************
+
+- offsets: 2ae9
+  gl: |
+    Este é un hospital. ¿Precisades atención médica?<end>
+
+- offsets: 2b54
+  gl: |
+    Hmm. Pódovos deixar como novos por <number> mesetas. ¿Procedo?<end>
+
+- offsets: 2b99
+  gl: |
+    ¿Alguén máis precisa tratamento?<end>
+
+- offsets: 2af9
+  gl: |
+    ¿Quen require a nosa atención?<end>
+
+- offsets: 2b8a
+  gl: |
+    Grazas pola espera.<line>
+    Ide con coidado.<wait>
+
+- offsets: 2bb1
+  gl: |
+    Sinto non poder axudar. Ide con coidado aí fóra.<wait>
+
+- offsets: 2b37
+  gl: |
+    Ide con coidado aí fóra.<wait>
+
+- offsets: 2b2b
+  gl: |
+    Paréceme que gozades dunha saúde perfecta...<wait>
+
+
+# **************
+# *** Church ***
+# **************
+
+- offsets: 2be7
+  gl: |
+    Isto é unha igrexa. ¿Precisades revivir unha alma que partiu?<end>
+
+- offsets: # Unused
+  gl: |
+    Entón rezarei por vós.<wait>
+
+- offsets: 2bfb
+  gl: |
+    ¿Quen debe ser revivido?<end>
+
+- offsets: 2c24
+  # Resurrection cost is Level * 20 so is definitely plural.
+  gl: |
+    A nosa doazón suxerida é de <number> mesetas.<end>
+
+- offsets: 2c37
+  gl: |
+    Pensade nos que partiron mentres recito unha oración.<delay>
+
+- offsets: 2c60
+  # If you have enough money
+  gl: |
+    ¡ArtemuhamuRAmu! ¡ArtemuhamuHAmu! ¡STRATOPON!<delay>
+
+- offsets: 2c82
+  # If you don't have enough money
+  gl: |
+    ArutemuhamuRAmu ¡A--gh!<line>
+    ¡Cof! ¡Cof!<wait more>
+    Desculpade.<line>
+    Por ALGUNHA razón, fallei.<wait>
+
+- offsets: 2c71
+  gl: |
+    ¿Hai alguén máis?<end>
+
+- offsets: 2ca8
+  gl: |
+    Para subir de nivel,<wait>
+
+- offsets: 2d16
+  gl: |
+    <player> necesita <number><internal hint 01> punto<s> de experiencia.<wait>
+  
+- offsets: 2cef
+  # If a party member is already at max level...
+  gl: |
+    <player> xa está no nivel máximo.<wait>
+
+- offsets: 2ca2
+  gl: |
+    Que o teu futuro estea cheo de bendicións de Deus.<wait>
+
+- offsets: 2c90
+  gl: |
+    ¿<player>? Pois eu non che vexo pinta de defunto.<wait more>
+    Se precisas atención médica, aconséllote buscar o hospital máis próximo.<end>
+
+
+# ************************
+# *** Monster Dialogue ***
+# ************************
+
+# First 9 are in response to the "speak" battle menu
+
+- offsets: 1ae5
+  gl: |
+    ‘Queremos facernos amigos da xente de Palma.’<wait>
+
+- offsets: 1ae7
+  gl: |
+    ‘¡Agora comería uns Froitos de Laerma!’<wait>
+
+- offsets: 1ae9
+  gl: |
+    ‘Non deberías ir contra o señor Lashiec.’<wait>
+
+- offsets: 1aeb
+  gl: |
+    ‘¡Ah! ¿Así que entendes a nosa lingua?’<wait>
+
+- offsets: 1aed
+  gl: |
+    ‘¡Iuju!’<wait>
+
+- offsets: 1aef
+  gl: |
+    ‘Cando esteas nas masmorras, ten coidado coas trampas.’<wait>
+
+- offsets: 1af1
+  gl: |
+    ‘Vaste mancar se abres cofres do tesouro sen coidado.’<wait>
+
+- offsets: 1af3
+  gl: |
+    ‘¡Malditos ladróns!’<wait>
+
+- offsets: 1af5
+  gl: |
+    ‘A xente ódianos, fagamos o que fagamos.’<wait>
+
+# The next 10 are from enemies that you can only talk to with magic.
+
+- offsets: 1cce
+  gl: |
+    ‘¡A Frauta Calmante soa tan ben!’<wait>
+
+- offsets: 1cd0
+  gl: |
+    ‘¡Os Rompexeos poden atravesar o xeo!’<wait>
+
+- offsets: 1cd2
+  gl: |
+    ‘Lord Lashiec vive alá arriba, no ceo.’<wait>
+
+- offsets: 1cd4
+  # This line has a typo: ラスコニアンポット should be ラコニアンポット.
+  # Please note that the kanji rendition below fixes this mistake.
+  gl: |
+    ‘O Doutor Tolo de Avion ten unha Ola de Laconia.’<wait>
+
+- offsets: 1cd6
+  gl: |
+    ‘Hai sitios no ceo aos que nin unha nave espacial pode chegar.’<wait>
+
+- offsets: 1cd8
+  gl: |
+    ‘Necesitas ter certo obxecto para facer medrar os Froitos de Laerma.’<wait>
+
+- offsets: 1cda
+  gl: |
+    ‘Algúns labirintos das masmorras teñen portas agochadas.’<wait>
+
+- offsets: 1cdc
+  gl: |
+    ‘¡A Chave Milagrosa pode abrir portas máxicas!’<wait>
+
+- offsets: 1cde
+  gl: |
+    ‘Algúns dezorianos son mentireiros, así que ten coidado.’<wait>
+
+- offsets: 1ce0
+  gl: |
+    ‘Tes valor para falar comigo. Direiche un segredo a cambio.<wait more>
+    A mesma telepatía que usas agora tamén serve para detectar trampas.’<wait>
+
+
+# **************
+# *** Saving ***
+# **************
+
+- offsets: 1e3b
+  gl: |
+    ¿Gardar a partida?<line>
+    Escolle un espazo.<end>
+
+- offsets: ScriptConfirmSlot
+  gl: |
+    Espazo <number>, ¿tes a certeza?<end>
+
+- offsets: 1e55
+  gl: |
+    Vale. Gardando no espazo <number>...<delay>
+
+- offsets: ScriptDone,1e91
+  gl: |
+    ...feito.<wait>
+
+
+# ************************
+# *** Loading/Deleting ***
+# ************************
+
+ # Continue/Save "dialogue" removed...
+- offsets: #07ee
+  gl: |
+    Continuando unha partida gardada.<line>
+    Escolle un espazo.<end>
+
+- offsets: #07fe
+    <number>.<delay>
+  gl: |
+    Vale. Continuando desde o espazo <number>.<delay>
+
+- offsets: # Unused
+  gl: |
+    Ese contrasinal é incorrecto.<line>
+    Por favor, téntao de novo.<wait>
+
+- offsets: #07e3
+  # No longer used
+  gl: |
+    ¿Queres continuar unha partida gardada?<end>
+
+- offsets: #082f
+  gl: |
+    ¿Queres borrar unha partida gardada?<end>
+
+- offsets: #083a
+  gl: |
+    Borrando unha partida gardada.<line>
+    Por favor, escolle un espazo.<end>
+
+- offsets: ScriptDeletingFromSlotN
+  # <delay> is nicer than<wait> here - Maxim
+  gl: |
+    Borrando a partida do espazo <number>...<delay>
+
+- offsets: ScriptNoSavedGames
+  # This is not in the original game.
+  gl: |
+    ¡Non hai partidas gardadas!<wait>
+
+- offsets: ScriptDoYouWantToEquip
+  # This is not in the original game, see https://github.com/maxim-zhao/psrp/issues/50
+  # It is only used for weapons, shields and armour - the first 32 items in the items list.
+  gl: |
+    Aquí tes, <article><item>. ¿Queres equipalo?<end>

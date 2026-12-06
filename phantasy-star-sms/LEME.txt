@@ -1,0 +1,81 @@
+================================================================
+  PHANTASY STAR (MASTER SYSTEM) - TRADUCIÓN AO GALEGO
+  Versión 0.9 (sen probar por humanos) · 06/12/2026
+  Enxebre Traducións · https://enxebre-traducions.github.io
+================================================================
+
+ESTADO
+------
+Aínda sen xogar enteira por humanos. Está traducida enteira e
+xogouse o comezo nun emulador (Mesen): pantalla de título,
+introdución, menús e opcións. Se a xogas, avísanos de ata onde
+chegaches e de calquera fallo que vexas.
+
+
+BASEADA NA RETRADUCIÓN DE SMS POWER!
+------------------------------------
+Esta tradución está feita sobre a Phantasy Star Retranslation
+(versión 2.7) de SMS Power!: Maxim, Paul Jensen, Z80 Gaiden,
+Satsu, Popfan e kusfo, entre outros. O seu motor fai todo o
+traballo difícil: texto comprimido, nomes de obxectos con artigo
+automático, fiestras máis grandes, fontes novas e moitas melloras
+sobre o xogo de 1987. Nós só puxemos o galego enriba.
+
+  https://www.smspower.org/Translations/PhantasyStar-SMS-EN
+  https://github.com/maxim-zhao/psrp
+
+Ese proxecto só acepta traducións de persoas que falen a lingua
+e non fagan traducións xeradas por IA sen revisar. Esta tradución
+fíxose con IA, así que NON forma parte da súa retradución oficial
+nin está avalada por eles. Calquera fallo é noso, non deles.
+
+
+QUE TRAE
+--------
+  - Os 470 textos do xogo: diálogos, mensaxes de combate, tendas,
+    a introdución e o final.
+  - Os nomes de todos os obxectos, armas, armaduras, vehículos e
+    monstros, cos seus artigos en galego (un/unha/o/a/os,
+    dun/dunha/do/da/dos).
+  - Menús, feitizos, pantalla de opcións, proba de son, pantalla
+    para escribir o nome e créditos.
+  - Pantalla de título en galego e os letreiros da cidade
+    («TENDA» e «SAÍDA»).
+  - Con ¿ ¡ e tiles, que a fonte da retradución xa trae.
+
+
+ROM DE DESTINO E PARCHES
+------------------------
+O parche aplícase á ROM XAPONESA orixinal, sen ningunha tradución
+(a mesma que usa a retradución de SMS Power!):
+
+  Phantasy Star (Japan).sms
+      CRC32 6605D36A · MD5 dfebc48dfe8165202b7f002d8bac477b
+      524 288 bytes
+
+Non valen a versión USA/Europa, a brasileira nin as de Virtual
+Console ou Sega Ages.
+
+  phantasy_star_galego.bps  (recomendado: avisa se a ROM non é a boa)
+  phantasy_star_galego.ips  (para aplicadores antigos; non comproba)
+
+Na web hai un parcheador que funciona no navegador sen subir a ROM
+a ningures. Á man, con Floating IPS (Flips), Rom Patcher JS ou
+calquera aplicador de BPS.
+
+
+FONTE
+-----
+O código e os textos desta tradución están na carpeta «fonte», coas
+mesmas condicións que o proxecto orixinal (sen restricións): quen
+queira pode recompilala ou melloralla. Ver fonte/COMO-COMPILAR.md.
+
+
+CRÉDITOS
+--------
+  Tradución ao galego: Enxebre Traducións, con IA
+  Retradución, motor e ferramentas: SMS Power! (Maxim, Paul Jensen,
+    Z80 Gaiden, Satsu, Popfan, kusfo e o resto do equipo)
+  Xogo orixinal: SEGA, 1987
+
+Non se inclúe nin se distribúe ningunha ROM.

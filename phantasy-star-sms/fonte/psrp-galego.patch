@@ -1,0 +1,42 @@
+diff --git a/psrp/makefile b/psrp/makefile
+index 0299231..a548778 100644
+--- a/psrp/makefile
++++ b/psrp/makefile
+@@ -19,6 +19,7 @@ WORD_COUNT_fr-extended = 111
+ WORD_COUNT_pt-br = 58
+ WORD_COUNT_ca = 51
+ WORD_COUNT_es = 66
++WORD_COUNT_gl = 66
+ WORD_COUNT_de = 85
+ WORD_COUNT_pt-pt = 50
+ WORD_COUNT_literal = 69
+diff --git a/psrp/tools.py b/psrp/tools.py
+index 5383fae..75715dc 100644
+--- a/psrp/tools.py
++++ b/psrp/tools.py
+@@ -384,13 +384,13 @@ class ScriptEntry:
+             self.buffer.append(ScriptingCode.SymbolArticle)
+             self.buffer.append(2)  # uppercase
+             self.script_hints = True
+-        elif tag in ["de","do","del"]:
++        elif tag in ["de","do","del"]:  # do = galego (e pt)
+             # Possessives (fr, pt-br, ca, es)
+             self.buffer.append(ScriptingCode.SymbolArticle)
+             self.buffer.append(3)
+             self.script_hints = True
+-        elif tag == "à":
+-            # Directives (fr)
++        elif tag in ["à", "ao"]:
++            # Directives (fr; gl «ao/á/aos/a un/a unha»)
+             self.buffer.append(ScriptingCode.SymbolArticle)
+             self.buffer.append(4)
+             self.script_hints = True
+@@ -428,7 +428,7 @@ class ScriptEntry:
+             self.buffer.append(ScriptingCode.SymbolArticle)
+             self.buffer.append(5)
+             pass
+-        elif tag in ["he/she","Sie/Er","él/ella","Il/Elle","ell/ella", "ele/ela"]:
++        elif tag in ["he/she","Sie/Er","él/ella","Il/Elle","ell/ella", "ele/ela", "el/ela"]:
+             # Pronoun 0
+             self.buffer.append(ScriptingCode.SymbolPronoun)
+             self.buffer.append(0)
