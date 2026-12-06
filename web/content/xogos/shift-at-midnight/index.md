@@ -7,7 +7,7 @@ plataforma: "PC (Linux)"
 ano: 2026
 compania: "Bun Muen"
 xenero: "Terror e investigación"
-version: "1.0"
+version: "1.1"
 estado: "Completa"
 
 probada: true
@@ -21,11 +21,16 @@ escaparate_sen_portada: true
 escaparate:
   - "capturas/tenda.png"
   - "capturas/menu.png"
+  - "capturas/nova-noite.png"
 galeria:
   - imaxe: "capturas/tenda.png"
     texto: "Primeira noite: o obxectivo, dentro da tenda"
   - imaxe: "capturas/menu.png"
-    texto: "O menú principal"
+    texto: "O menú principal, coa bandeira galega"
+  - imaxe: "capturas/idiomas.png"
+    texto: "O selector de idioma: a bandeira galega no sitio da alemá"
+  - imaxe: "capturas/nova-noite.png"
+    texto: "Comeza unha nova noite"
   - imaxe: "capturas/quenda.png"
     texto: "Chegada á gasolineira"
   - imaxe: "capturas/partidas.png"
@@ -39,7 +44,7 @@ traducido:
   - "Todos os diálogos dos clientes e dos compañeiros"
   - "Os menús, as opcións, os consellos e as mensaxes da quenda"
   - "A base de datos de carnés e a de coches"
-  - "No menú de idioma, «Galego» onde antes poñía «Deutsch»"
+  - "No menú de idioma, «Galego» onde antes poñía «Deutsch», e a bandeira galega no sitio da alemá"
 sen_traducir:
   - "Quedan algúns restos en inglés, como os letreiros debuxados no escenario"
 
@@ -55,12 +60,12 @@ instalador:
     - "Fai dobre clic en `instalar.sh` (se pregunta que facer, escolle *Executar*). Ábrese unha xanela de terminal onde só tes que ir respondendo: busca o xogo el só (Steam, Heroic, Lutris, Bottles, Wine, ~/Games…) e pregúntache en cal das copias o pon; escribe o número e preme Intro. Se o tes noutro sitio, escolle «0» e indícalle a carpeta do xogo."
     - "Abre o xogo e, no menú de idioma, escolle **Galego**."
     - "Para volver ao alemán: dobre clic en `desinstalar.sh`."
-  nota: "O galego ocupa o sitio do alemán: no menú de idioma, «Deutsch» pasa a chamarse «Galego». O instalador garda os ficheiros orixinais ao lado (`.orixinal`) e o desinstalador volve poñelos. Se o dobre clic abre o texto do ficheiro en vez de executalo (pasa en GNOME), fai clic dereito nel e escolle executalo como programa, ou abre unha terminal na carpeta e escribe `bash instalar.sh`."
+  nota: "O galego ocupa o sitio do alemán: no menú de idioma, «Deutsch» pasa a chamarse «Galego» e leva a bandeira galega. O instalador garda os ficheiros orixinais ao lado (`.orixinal`) e o desinstalador volve poñelos. Se o dobre clic abre o texto do ficheiro en vez de executalo (pasa en GNOME), fai clic dereito nel e escolle executalo como programa, ou abre unha terminal na carpeta e escribe `bash instalar.sh`."
 
 descargas:
   - nome: "Shift at Midnight en galego"
-    nota: "Versión 1.0 (.zip, 736 KB)"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/shift-at-midnight-v1.0/Shift-at-Midnight-en-galego-1.0.zip"
+    nota: "Versión 1.1 (.zip, 738 KB)"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/shift-at-midnight-v1.1/Shift-at-Midnight-en-galego-1.1.zip"
     destacada: true
 
 creditos:
