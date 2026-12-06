@@ -1,0 +1,20 @@
+{{/* Unha sección de xogos coa súa grella e os seus filtros (plataforma e orde).
+     Recibe dict: id, titulo, entrada, xogos, nivel ("h1"/"h2", por defecto h2), clase. Se non hai xogos, non sae. */}}
+{{ with .xogos }}
+{{ $nivel := $.nivel | default "h2" }}
+<section class="seccion{{ with $.clase }} {{ . }}{{ end }}" id="{{ $.id }}" aria-labelledby="{{ $.id }}-titulo">
+  <div class="envoltorio">
+    <div class="seccion-cabeceira">
+      <div>
+        {{ printf "<%s id=%q>%s</%s>" $nivel (printf "%s-titulo" $.id) $.titulo $nivel | safeHTML }}
+        <p class="seccion-entrada">{{ $.entrada | safeHTML }}</p>
+      </div>
+      {{ partial "filtros.html" (dict "id" $.id "xogos" .) }}
+    </div>
+    <div class="grella-xogos" data-grella>
+      {{ range . }}{{ partial "tarxeta.html" . }}{{ end }}
+    </div>
+    <p class="baleiro" data-baleiro hidden>Ningunha tradución desta plataforma aquí.</p>
+  </div>
+</section>
+{{ end }}

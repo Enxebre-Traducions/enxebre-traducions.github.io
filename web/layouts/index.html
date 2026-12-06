@@ -33,7 +33,7 @@
       <h1>Ti pos o xogo,<br> nós <em>o&nbsp;galego</em>.</h1>
       <p class="heroe-entrada">Traducimos videoxogos ao galego, sexan clásicos de consola ou xogos de PC. Aquí non hai xogos, só a tradución: nos de consola, o parche aplícase no teu navegador; nos de PC, un instalador para Linux faino por ti.</p>
       <div class="heroe-botons">
-        <a class="boton boton-primario" href="#xogos">Ver as traducións</a>
+        <a class="boton boton-primario" href="#probadas">Ver as traducións</a>
         <a class="boton boton-secundario" href="#como-funciona">Como funciona</a>
       </div>
       <dl class="heroe-cifras">
@@ -90,25 +90,14 @@
   </div>
 </section>
 
-<section class="seccion" id="xogos">
-  <div class="envoltorio">
-    <div class="seccion-cabeceira">
-      <div>
-        <h2>Traducións</h2>
-        <p class="seccion-entrada">Cada ficha leva as capturas, o xogo exacto que precisas, o parcheador ou o instalador, e os comentarios.</p>
-      </div>
-      {{ partial "filtros.html" $xogos }}
-    </div>
-    <div class="grella-xogos" data-grella>
-      {{ range $xogos }}{{ partial "tarxeta.html" . }}{{ end }}
-    </div>
-    <p class="baleiro" data-baleiro hidden>Ningunha tradución cumpre eses filtros.</p>
-  </div>
-</section>
+{{/* as traducións en tres bloques: probadas por humanos, pendentes de probar e as que aínda non saíron */}}
+{{ partial "seccion-xogos.html" (dict "id" "probadas" "titulo" "Probadas por humanos" "xogos" $probadas
+     "entrada" "Unha persoa xogounas coa tradución posta. Cada ficha leva as capturas, o xogo exacto que precisas, o parcheador ou o instalador, e os comentarios.") }}
+{{ partial "seccion-xogos.html" (dict "id" "pendentes" "titulo" "Pendentes de probar" "xogos" ($xogos | complement $probadas)
+     "entrada" "Completas e revisadas polas comprobacións automáticas, pero aínda ninguén as xogou enteiras. Se atopas un erro, avísanos.") }}
+{{ partial "proximamente.html" $proximas }}
 
 {{ partial "ultimos-comentarios.html" $todas }}
-
-{{ partial "proximamente.html" $proximas }}
 
 {{ partial "amigas.html" . }}
 

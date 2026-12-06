@@ -17,29 +17,36 @@
   escuroDoSistema.addEventListener("change", () => { if (!raiz.dataset.theme) avisarGiscus(); });
 
   // ---------- Filtros ----------
-  const filtros = document.querySelector("[data-filtros]");
-  const grella = document.querySelector("[data-grella]");
-  if (filtros && grella) {
-    const chips = filtros.querySelectorAll("[data-sistema]");
-    const soProbadas = filtros.querySelector("[data-so-probadas]");
-    const baleiro = document.querySelector("[data-baleiro]");
-    let sistema = "";
+  // Cada sección ten os seus: plataforma (ou todas) e orde (novidades, A-Z, Z-A).
+  document.querySelectorAll("[data-filtros]").forEach((filtros) => {
+    const seccion = filtros.closest("section");
+    const grella = seccion && seccion.querySelector("[data-grella]");
+    if (!grella) return;
+    const sistema = filtros.querySelector("[data-sistema]");
+    const orde = filtros.querySelector("[data-orde]");
+    const baleiro = seccion.querySelector("[data-baleiro]");
+    const tarxetas = [...grella.querySelectorAll(".tarxeta")];
     const aplicar = () => {
+      const s = sistema.value;
       let visibles = 0;
-      grella.querySelectorAll(".tarxeta").forEach((t) => {
-        const ok = (!sistema || t.dataset.sistema.split("|").includes(sistema)) && (!soProbadas.checked || t.dataset.probada === "si");
+      tarxetas.forEach((t) => {
+        const ok = !s || t.dataset.sistema.split("|").includes(s);
         t.hidden = !ok;
         if (ok) visibles++;
       });
+      const porTitulo = (a, b) => a.dataset.titulo.localeCompare(b.dataset.titulo, "gl");
+      const ordenadas = [...tarxetas].sort(
+        orde.value === "az" ? porTitulo
+        : orde.value === "za" ? (a, b) => porTitulo(b, a)
+        : (a, b) => b.dataset.data.localeCompare(a.dataset.data));
+      grella.append(...ordenadas);
       if (baleiro) baleiro.hidden = visibles > 0;
     };
-    chips.forEach((chip) => chip.addEventListener("click", () => {
-      sistema = chip.dataset.sistema;
-      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
-      aplicar();
-    }));
-    soProbadas.addEventListener("change", aplicar);
-  }
+    sistema.addEventListener("change", aplicar);
+    orde.addEventListener("change", aplicar);
+    // ao volver atrás o navegador recorda o escollido
+    aplicar();
+  });
 
   // ---------- Escaparate da portada ----------
   // Pasa polas capturas en galego de todas as fichas. Párase co rato enriba, co foco dentro ou

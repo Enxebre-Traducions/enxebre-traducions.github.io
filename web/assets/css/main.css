@@ -308,21 +308,17 @@ code, kbd { font-family: var(--mono); font-size: .88em; }
 /* ---------- Filtros ---------- */
 
 .filtros { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip {
-  font: 600 .9rem/1 var(--letra); padding: .6em 1em; border-radius: 999px; cursor: pointer;
-  border: 1px solid var(--raia-forte); background: var(--superficie); color: var(--tinta-suave);
-  transition: background-color .15s, color .15s, border-color .15s;
+.desplegable { display: inline-flex; flex-direction: column; gap: 4px; font-size: .8rem; font-weight: 600; color: var(--tinta-tenue); text-transform: uppercase; letter-spacing: .04em; }
+.desplegable select {
+  appearance: none; font: 600 .95rem/1.2 var(--letra); text-transform: none; letter-spacing: 0;
+  min-width: 11em; padding: .6em 2.4em .6em 1em; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--raia-forte); background-color: var(--superficie); color: var(--tinta);
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: right 1.2em center, right .85em center; background-size: 5px 5px; background-repeat: no-repeat;
+  transition: border-color .15s;
 }
-.chip:hover { color: var(--tinta); border-color: var(--tinta-tenue); }
-.chip[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--fondo); }
-.interruptor { display: inline-flex; align-items: center; gap: 10px; font-size: .93rem; font-weight: 550; color: var(--tinta-suave); cursor: pointer; user-select: none; }
-.interruptor input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.interruptor-pista { position: relative; width: 40px; height: 24px; border-radius: 999px; background: var(--raia-forte); transition: background-color .2s; flex: none; }
-.interruptor-pista::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .25); transition: transform .2s; }
-.interruptor input:checked + .interruptor-pista { background: var(--si); }
-.interruptor input:checked + .interruptor-pista::after { transform: translateX(16px); }
-.interruptor input:focus-visible + .interruptor-pista { outline: 3px solid var(--acento); outline-offset: 2px; }
+.desplegable select:hover { border-color: var(--tinta-tenue); }
+.desplegable select:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
 
 /* ---------- Tarxetas ---------- */
 
