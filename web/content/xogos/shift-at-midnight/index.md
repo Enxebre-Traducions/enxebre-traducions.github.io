@@ -15,8 +15,25 @@ probada_data: 2026-12-06
 probada_texto: "Unha persoa xogouna coa tradución posta, sen atopar textos rotos nin letras raras."
 
 portada: "capturas/portada.png"
-# a portada é a ilustración do xogo (en inglés): fóra do escaparate ata que haxa capturas en galego
+# a portada é a ilustración do xogo (en inglés): fóra do escaparate
 escaparate_sen_portada: true
+# capturas que saen tamén no escaparate da portada da web (teñen que amosar o galego)
+escaparate:
+  - "capturas/tenda.png"
+  - "capturas/menu.png"
+galeria:
+  - imaxe: "capturas/tenda.png"
+    texto: "Primeira noite: o obxectivo, dentro da tenda"
+  - imaxe: "capturas/menu.png"
+    texto: "O menú principal"
+  - imaxe: "capturas/quenda.png"
+    texto: "Chegada á gasolineira"
+  - imaxe: "capturas/partidas.png"
+    texto: "As partidas gardadas"
+  - imaxe: "capturas/controis.png"
+    texto: "O menú de pausa e os controis"
+  - imaxe: "capturas/sair.png"
+    texto: "Aviso antes de saír ao menú"
 
 traducido:
   - "Todos os diálogos dos clientes e dos compañeiros"
