@@ -23,6 +23,9 @@ body:
         - Valor Mortis (PC)
         - "The Legend of Zelda: Ocarina of Time (remake) (PC)"
         - "Oddworld: New 'n' Tasty (PC)"
+        - Shift at Midnight (PC)
+        - God of War (PS2)
+        - King of Dragon Pass (PC)
         - Outro
     validations:
       required: true
