@@ -10,9 +10,7 @@ xenero: "Terror e investigación"
 version: "1.1"
 estado: "Completa"
 
-probada: true
-probada_data: 2026-12-06
-probada_texto: "Unha persoa xogouna coa tradución posta, sen atopar textos rotos nin letras raras."
+probada: false
 
 portada: "capturas/portada.png"
 # a portada é a ilustración do xogo (en inglés): fóra do escaparate
@@ -33,10 +31,6 @@ galeria:
     texto: "Primeira noite: o obxectivo, dentro da tenda"
   - imaxe: "capturas/nova-noite.png"
     texto: "Comeza unha nova noite"
-  - imaxe: "capturas/quenda.png"
-    texto: "Chegada á gasolineira"
-  - imaxe: "capturas/menu.png"
-    texto: "O menú principal, coa bandeira galega"
   - imaxe: "capturas/idiomas.png"
     texto: "O selector de idioma: a bandeira galega no sitio da alemá"
 
