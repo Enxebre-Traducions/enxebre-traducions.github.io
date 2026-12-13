@@ -26,6 +26,7 @@ body:
         - Shift at Midnight (PC)
         - God of War (PS2)
         - King of Dragon Pass (PC)
+        - Hades (PC)
         - Outro
     validations:
       required: true
