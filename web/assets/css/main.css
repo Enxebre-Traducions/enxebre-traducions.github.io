@@ -219,7 +219,8 @@ code, kbd { font-family: var(--mono); font-size: .88em; }
   -webkit-mask-image: linear-gradient(to bottom, black, transparent 85%);
   opacity: .55;
 }
-.heroe-grella { position: relative; display: grid; grid-template-columns: 1.08fr .92fr; gap: clamp(32px, 6vw, 72px); align-items: center; }
+.heroe-grella { position: relative; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: clamp(32px, 6vw, 72px); align-items: center; }
+.heroe-grella > * { min-width: 0; }
 .antetitulo {
   font-family: var(--letra-pixel); font-size: .82rem; text-transform: uppercase; letter-spacing: .06em;
   color: var(--acento); margin-bottom: 1em;
@@ -276,7 +277,7 @@ code, kbd { font-family: var(--mono); font-size: .88em; }
 .amosa-orixinal .escaparate-gl, .amosa-orixinal .escaparate-etiqueta-gl { opacity: 0; }
 .escaparate-pe { display: block; text-align: center; margin-top: 18px; font-size: .9rem; }
 .escaparate-puntos { display: flex; justify-content: center; gap: 2px; margin-top: 6px; }
-.escaparate-puntos button { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; }
+.escaparate-puntos button { display: grid; place-items: center; flex: 0 1 28px; min-width: 0; width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; }
 .escaparate-puntos button::before {
   content: ""; width: 8px; height: 8px; border-radius: 4px;
   background: color-mix(in srgb, var(--tinta) 25%, transparent); transition: width .3s, background-color .3s;
