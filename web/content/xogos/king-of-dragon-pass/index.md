@@ -1,13 +1,14 @@
 ---
 title: "King of Dragon Pass"
 date: 2026-12-06
+lastmod: 2026-12-15
 subtitulo: "Guía o teu clan no Paso do Dragón: deuses, heroes, saqueos e sagas, agora en galego."
 sistema: "PC"
 plataforma: "PC (Linux)"
 ano: 1999
 compania: "A Sharp"
 xenero: "Estratexia e rol"
-version: "0.9"
+version: "0.9.1"
 estado: "Completa"
 
 probada: false
@@ -52,8 +53,8 @@ instalador:
 
 descargas:
   - nome: "King of Dragon Pass en galego"
-    nota: "Versión 0.9 (.zip, 10 MB)"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/king-of-dragon-pass-v0.9/King-of-Dragon-Pass-en-galego-0.9.zip"
+    nota: "Versión 0.9.1 (.zip, 10 MB)"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/king-of-dragon-pass-v0.9.1/King-of-Dragon-Pass-en-galego-0.9.1.zip"
     destacada: true
 
 creditos:
