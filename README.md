@@ -53,9 +53,9 @@ xogos serían meses de enxeñaría inversa en vez de días de tradución.
 | [Crisol: Theater of Idols](https://enxebre-traducions.github.io/xogos/crisol-theater-of-idols/) | PC (Linux) | v1.0.1 | Completa, con dobraxe opcional | ✅ Si |
 | [The Legend of Zelda: Ocarina of Time (remake)](https://enxebre-traducions.github.io/xogos/ocarina-of-time-remake/) | PC (Linux), co port de PC Longshot | v1.0 | Completa (textos) | ✅ Si, xogada enteira |
 | [Oddworld: New 'n' Tasty](https://enxebre-traducions.github.io/xogos/oddworld-new-n-tasty/) | PC (Linux) | v1.0.1 | Completa, con dobraxe opcional | ✅ Si |
-| [Shift at Midnight](https://enxebre-traducions.github.io/xogos/shift-at-midnight/) | PC (Linux) | v1.1 | Completa | ⏳ Aínda non |
+| [Shift at Midnight](https://enxebre-traducions.github.io/xogos/shift-at-midnight/) | PC (Linux) | v1.1 | Completa | ✅ Si |
 | [God of War (USA)](https://enxebre-traducions.github.io/xogos/god-of-war/) | PlayStation 2 | v0.4 | Completa, con dobraxe | ⏳ Aínda non: o comezo, ata a primeira parte do barco |
-| [King of Dragon Pass](https://enxebre-traducions.github.io/xogos/king-of-dragon-pass/) | PC (Linux) | v0.9.1 | Completa | ⏳ Aínda non: o comezo dunha partida |
+| [King of Dragon Pass](https://enxebre-traducions.github.io/xogos/king-of-dragon-pass/) | PC (Linux) | v0.9.1 | Completa | ✅ Si |
 | [Phantasy Star (Japan)](https://enxebre-traducions.github.io/xogos/phantasy-star-sms/) | Master System | v0.9 | Completa (sobre a retradución de SMS Power!) | ⏳ Aínda non: o comezo, en Mesen |
 | [Hades](https://enxebre-traducions.github.io/xogos/hades/) | PC (Linux) | v1.0 | Completa (textos) | ✅ Si |
 

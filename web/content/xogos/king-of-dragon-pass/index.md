@@ -11,8 +11,9 @@ xenero: "Estratexia e rol"
 version: "0.9.1"
 estado: "Completa"
 
-probada: false
-sen_probar: "Probouse só o comezo dunha partida: a creación do clan e o primeiro ano. O xogo ten centos de escenas e moitas só saen en partidas moi concretas, así que é probable que aínda queden erros."
+probada: true
+probada_data: 2026-12-26
+probada_texto: "Unha persoa xogouna coa tradución posta."
 
 portada: "capturas/relacions.png"
 # capturas que saen tamén no escaparate da portada da web (teñen que amosar o galego)

@@ -10,7 +10,9 @@ xenero: "Terror e investigación"
 version: "1.1"
 estado: "Completa"
 
-probada: false
+probada: true
+probada_data: 2026-12-26
+probada_texto: "Unha persoa xogouna coa tradución posta."
 
 portada: "capturas/portada.png"
 # a portada é a ilustración do xogo (en inglés): fóra do escaparate
