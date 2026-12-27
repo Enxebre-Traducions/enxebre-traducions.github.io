@@ -1,15 +1,16 @@
 ---
 title: "Que é unha edición XEI?"
 antetitulo: "Edición con Xeito"
-subtitulo: "O mesmo xogo, na mesma tradución, e con melloras que podes activar ou deixar como estaban."
+subtitulo: "O mesmo xogo con melloras que podes activar ou deixar como estaban."
 ---
 
-## Dúas descargas, un xogo
+## Tres descargas, un xogo
 
-Algúns xogos da web teñen dúas descargas:
+Os xogos con edición XEI teñen tres descargas:
 
 - **Só tradución**: o xogo tal e como saíu, pero en galego.
-- **Edición XEI**: a mesma tradución e, ademais, melloras para xogar máis a gusto.
+- **Tradución + XEI**: a mesma tradución e, ademais, melloras para xogar máis a gusto.
+- **XEI solta**: só as melloras, sen traducir o xogo, para quen o queira xogar noutra lingua.
 
 XEI vén de **Edición con Xeito**. É o noso «DX».
 
@@ -29,10 +30,14 @@ As edicións XEI levan un logo **XEI** na pantalla do título. Se non o ves, é 
 
 ## Cal escollo?
 
-Se é a primeira vez que xogas e queres o orixinal, a **Só tradución**. Se xa o coñeces ou queres algunha das melloras, a **XEI**. As dúas aplícanse sobre a túa copia orixinal do xogo, non unha enriba da outra.
+Se é a primeira vez que xogas e queres o orixinal, a **Só tradución**. Se xa o coñeces ou queres algunha das melloras, a **Tradución + XEI**. As tres aplícanse sobre a túa copia orixinal do xogo, non unha enriba da outra.
 
 Cada edición ten o seu propio aviso de «probada por humanos», porque unha pode estar máis probada ca a outra.
 
 ## Xogos con edición XEI
 
 {{< xogos-xei >}}
+
+## In English
+
+XEI editions add optional improvements to a game: video modes, frame rate, difficulty, bug fixes and more. The download called **«XEI solta»** has only those improvements and does not translate the game, so you can play it in its original languages. That package has a README in English.

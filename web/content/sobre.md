@@ -14,7 +14,7 @@ Non enganamos a ninguén: **as traducións fanse con IA**. A IA traduce os texto
 
 ## Edicións XEI
 
-Algúns xogos teñen, á parte da tradución de sempre, unha [edición XEI]({{< relref "xei" >}}): a mesma tradución con melloras opcionais.
+Algúns xogos teñen, á parte da tradución de sempre, unha [edición XEI]({{< relref "xei" >}}): a mesma tradución con melloras opcionais. As melloras tamén se poden descargar soltas, sen traducir o xogo.
 
 ## «Probada por humanos»
 

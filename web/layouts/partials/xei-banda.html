@@ -8,7 +8,7 @@
       {{ partial "xei-placa.html" "grande" }}
       <div class="xei-banda-texto">
         <h2 id="edicions-xei-titulo">Edicións XEI: o xogo, con xeito</h2>
-        <p>Algúns xogos teñen dúas descargas: a tradución de sempre e a <strong>edición XEI</strong>, que ademais trae melloras que podes activar ou non, como máis fluidez, brillo ou dificultade.</p>
+        <p>Á parte da tradución de sempre, algúns xogos teñen <strong>edición XEI</strong>: melloras que podes activar ou non, como máis fluidez, brillo ou dificultade. Con tradución ou soltas, para xogar noutra lingua.</p>
         <p class="xei-banda-xogos">Xa {{ cond (eq (len .) 1) "a ten" "a teñen" }}:
           {{ range $i, $x := . }}{{ if $i }}, {{ end }}<a href="{{ $x.RelPermalink }}#edicion-xei">{{ $x.Title }}</a>{{ end }}</p>
       </div>

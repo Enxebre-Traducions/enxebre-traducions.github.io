@@ -43,7 +43,7 @@ sen_traducir:
 
 rom:
   nome: "Silent Hill: Origins (USA), SLUS-21731, en imaxe .iso"
-  nota: "A versión americana, de 60 Hz. Serve para as dúas edicións. Os paquetes non traen nada do xogo."
+  nota: "A versión americana, de 60 Hz. Serve para as tres descargas. Os paquetes non traen nada do xogo."
   crc32: "5A23C164"
   md5: "bf0d8835d0543308b0f7bcf9a355697d"
   tamano: "3 074 785 280 bytes"
@@ -53,10 +53,14 @@ descargas:
     nota: "Versión 0.9 (.zip, 600 KB). O xogo orixinal, en galego"
     url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9/Silent-Hill-Origins-en-galego-PS2-0.9.zip"
     destacada: true
-  - nome: "Edición XEI"
+  - nome: "Tradución + XEI"
     xei: true
     nota: "Versión 0.9 (.zip, 620 KB). En galego e con melloras opcionais"
     url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9/Silent-Hill-Origins-XEI-en-galego-PS2-0.9.zip"
+  - nome: "XEI solta, sen traducir"
+    xei: true
+    nota: "Versión 0.9 (.zip, 590 KB). Só as melloras, para xogar noutra lingua · Improvements only, in English and 4 more languages"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9/Silent-Hill-Origins-XEI-only-PS2-0.9.zip"
 
 # A edición XEI do xogo: ver layouts/partials/xei-ficha.html
 xei:
@@ -103,7 +107,8 @@ Está traducido enteiro ao galego, tomando o inglés como base. No xogo, o galeg
 ### Que descarga escollo?
 
 - **Só tradución**, se queres o xogo tal e como saíu, pero en galego.
-- **Edición XEI**, se queres ademais as melloras. [Que é unha edición XEI?](/xei/)
+- **Tradución + XEI**, se queres ademais as melloras. [Que é unha edición XEI?](/xei/)
+- **XEI solta**, se só queres as melloras. O xogo queda nos seus cinco idiomas (inglés, francés, italiano, alemán e castelán) e o menú das melloras sae no que escollas. O LEME vén en castelán e en inglés.
 
 As partidas gardadas coa «Só tradución» seguen valendo na XEI.
 
@@ -113,4 +118,4 @@ Cada paquete leva un ficheiro `.xdelta` e un LEME coas instrucións. Aplícao á
 
 `xdelta3 -d -s "Silent Hill Origins (USA).iso" Silent-Hill-Origins-galego.xdelta "Silent Hill Origins (galego).iso"`
 
-As dúas edicións aplícanse sobre a **imaxe orixinal**, non unha enriba da outra. A imaxe en galego funciona en emuladores, como PCSX2, e na consola con calquera sistema que lea imaxes .iso (OPL, MX4SIO…).
+As tres aplícanse sobre a **imaxe orixinal**, non unha enriba da outra. A imaxe en galego funciona en emuladores, como PCSX2, e na consola con calquera sistema que lea imaxes .iso (OPL, MX4SIO…).
