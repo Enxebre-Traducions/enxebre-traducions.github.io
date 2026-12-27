@@ -351,6 +351,45 @@ code, kbd { font-family: var(--mono); font-size: .88em; }
 .tarxeta-pe { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .tarxeta-estado { font-size: .85rem; color: var(--tinta-tenue); }
 
+/* ---------- Edicións XEI ---------- */
+
+/* a placa: inclinada e vermella, coma o logo que levan os xogos no título */
+.xei-placa {
+  display: inline-block; transform: skewX(-10deg); vertical-align: .06em; white-space: nowrap;
+  padding: .3em .5em .34em; border-radius: 4px; background: linear-gradient(160deg, #d3242f, #97111b); color: #fff;
+  font: 400 .78em/1 var(--letra-pixel); letter-spacing: .04em; text-transform: uppercase;
+}
+.xei-placa > span { display: inline-block; transform: skewX(10deg); }
+.xei-placa.grande { justify-self: start; font-size: clamp(1.9rem, 4vw, 2.7rem); border-radius: 8px; box-shadow: 0 12px 28px -12px rgb(151 17 27 / .8); }
+.tarxeta-xei { background: rgb(176 24 34 / .94); }
+
+.xei-banda { padding-top: clamp(28px, 4vw, 44px); }
+.xei-banda-caixa {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 18px clamp(20px, 3.5vw, 40px);
+  padding: clamp(20px, 3vw, 30px) clamp(20px, 3.5vw, 36px); border-radius: var(--raio);
+  background: var(--superficie); border: 1px solid var(--raia); box-shadow: var(--sombra);
+}
+.xei-banda h2 { font-size: 1.4rem; margin-bottom: .3em; }
+.xei-banda p { margin: 0; color: var(--tinta-suave); max-width: 68ch; }
+.xei-banda .xei-banda-xogos { margin-top: .5em; font-size: .93rem; }
+.xei-boton { background: #b01822; color: #fff; }
+.xei-boton:hover { background: #8d0f18; color: #fff; }
+@media (max-width: 860px) { .xei-banda-caixa { grid-template-columns: 1fr; justify-items: start; } }
+
+.filtro-xei { align-self: flex-end; display: inline-flex; align-items: center; gap: .5em; min-height: 2.6em; font-size: .95rem; font-weight: 600; cursor: pointer; }
+.filtro-xei input { width: 1.15em; height: 1.15em; margin: 0; accent-color: #b01822; }
+
+.xei-ficha { scroll-margin-top: 90px; }
+.xei-ficha h2 .xei-placa { margin-right: .3em; }
+.xei-ficha .galeria-grella { margin-top: 8px; }
+.ficha-selo-grande .selo-xei { margin-top: 12px; padding-top: 12px; border-top: 1px solid color-mix(in srgb, currentColor 14%, transparent); }
+.selo-xei .xei-placa { margin-right: .3em; }
+.descarga.descarga-xei svg { color: #b01822; }
+.descarga.descarga-xei:hover { border-color: #b01822; background: color-mix(in srgb, #b01822 9%, var(--superficie)); }
+:root[data-theme="dark"] .descarga.descarga-xei svg { color: #f0616a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .descarga.descarga-xei svg { color: #f0616a; } }
+.descargas-axuda { margin: 12px 0 0; font-size: .9rem; }
+
 /* ---------- Selo ---------- */
 
 .selo {

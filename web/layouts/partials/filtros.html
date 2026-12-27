@@ -1,6 +1,7 @@
-{{/* Filtros dunha grella: plataforma e orde. Recibe dict: id (da sección) e xogos. */}}
+{{/* Filtros dunha grella: plataforma, orde e, se algún xogo a ten, edición XEI. Recibe dict: id (da sección) e xogos. */}}
 {{ $sistemas := slice }}
-{{ range .xogos }}{{ $sistemas = $sistemas | append (partial "categorias.html" .) }}{{ end }}
+{{ $xei := false }}
+{{ range .xogos }}{{ if .Params.xei }}{{ $xei = true }}{{ end }}{{ $sistemas = $sistemas | append (partial "categorias.html" .) }}{{ end }}
 <div class="filtros" data-filtros>
   <label class="desplegable">
     <span>Plataforma</span>
@@ -17,4 +18,10 @@
       <option value="za">Z-A</option>
     </select>
   </label>
+  {{ if $xei }}
+  <label class="filtro-xei">
+    <input type="checkbox" data-so-xei id="{{ .id }}-xei">
+    <span>Con {{ partial "xei-placa.html" "" }}</span>
+  </label>
+  {{ end }}
 </div>

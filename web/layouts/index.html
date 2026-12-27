@@ -90,6 +90,8 @@
   </div>
 </section>
 
+{{ partial "xei-banda.html" $xogos }}
+
 {{/* as traducións en tres bloques: probadas por humanos, pendentes de probar e as que aínda non saíron */}}
 {{ partial "seccion-xogos.html" (dict "id" "probadas" "titulo" "Probadas por humanos" "xogos" $probadas
      "entrada" "Unha persoa xogounas coa tradución posta. Cada ficha leva as capturas, o xogo exacto que precisas, o parcheador ou o instalador, e os comentarios.") }}

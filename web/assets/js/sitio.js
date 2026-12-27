@@ -24,13 +24,14 @@
     if (!grella) return;
     const sistema = filtros.querySelector("[data-sistema]");
     const orde = filtros.querySelector("[data-orde]");
+    const soXei = filtros.querySelector("[data-so-xei]");
     const baleiro = seccion.querySelector("[data-baleiro]");
     const tarxetas = [...grella.querySelectorAll(".tarxeta")];
     const aplicar = () => {
       const s = sistema.value;
       let visibles = 0;
       tarxetas.forEach((t) => {
-        const ok = !s || t.dataset.sistema.split("|").includes(s);
+        const ok = (!s || t.dataset.sistema.split("|").includes(s)) && (!soXei || !soXei.checked || t.dataset.xei === "si");
         t.hidden = !ok;
         if (ok) visibles++;
       });
@@ -44,6 +45,7 @@
     };
     sistema.addEventListener("change", aplicar);
     orde.addEventListener("change", aplicar);
+    if (soXei) soXei.addEventListener("change", aplicar);
     // ao volver atrás o navegador recorda o escollido
     aplicar();
   });

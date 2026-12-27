@@ -41,6 +41,21 @@
              placeholder="Mesen 2, ares, RetroArch co núcleo Mesen…">
     </label>
     {{ end }}
+    {{ if $p.xei }}
+    <fieldset class="campo">
+      <legend>Que edición?</legend>
+      <div class="opcions">
+        <label class="opcion">
+          <input type="radio" name="edicion" value="Só tradución {{ $p.version }}" checked>
+          <span><strong>Só tradución</strong><small>Versión {{ $p.version }}</small></span>
+        </label>
+        <label class="opcion">
+          <input type="radio" name="edicion" value="Edición XEI {{ $p.xei.version }}">
+          <span><strong>Edición XEI</strong><small>Versión {{ $p.xei.version }}</small></span>
+        </label>
+      </div>
+    </fieldset>
+    {{ end }}
     <label class="campo">
       <span>Algo máis? <small>(opcional)</small></span>
       <textarea name="notas" rows="3" placeholder="Que che pareceu, se algo che chamou a atención… Os erros, mellor nunha incidencia á parte."></textarea>

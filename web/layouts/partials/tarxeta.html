@@ -1,5 +1,5 @@
 {{/* Tarxeta dun xogo para as listas. Recibe a páxina do xogo. */}}
-<article class="tarxeta{{ if .Params.proximamente }} tarxeta-proxima{{ end }}" data-sistema="{{ delimit (partial "categorias.html" .) "|" }}" data-probada="{{ if .Params.probada }}si{{ else }}non{{ end }}" data-titulo="{{ .Title | lower }}" data-data="{{ .Date.Format "2006-01-02" }}">
+<article class="tarxeta{{ if .Params.proximamente }} tarxeta-proxima{{ end }}" data-sistema="{{ delimit (partial "categorias.html" .) "|" }}" data-probada="{{ if .Params.probada }}si{{ else }}non{{ end }}" data-xei="{{ if .Params.xei }}si{{ else }}non{{ end }}" data-titulo="{{ .Title | lower }}" data-data="{{ .Date.Format "2006-01-02" }}">
   <a class="tarxeta-ligazon" href="{{ .RelPermalink }}">
     <div class="tarxeta-imaxe{{ if .Params.pixelada }} pixelada{{ end }}">
       {{ with .Resources.Get .Params.portada }}
@@ -12,6 +12,7 @@
         {{ range .Params.tamen_en }}<span class="tarxeta-sistema">{{ . }}</span>{{ end }}
         {{/* os parches de PC son só para Linux (decisión do proxecto) */}}
         {{ if or (eq .Params.sistema "PC") (in (.Params.tamen_en | default slice) "PC") }}<span class="tarxeta-sistema tarxeta-linux">Linux</span>{{ end }}
+        {{ if .Params.xei }}<span class="tarxeta-sistema tarxeta-xei" title="Ten tamén edición XEI: a tradución e melloras opcionais">+ XEI</span>{{ end }}
         {{/* cantos comentarios ten a ficha; sitio.js marca «novo» se hai algún sen ler */}}
         {{ $fio := partial "fio.html" . }}
         {{ with hugo.Data.comentarios }}{{ with index .fios $fio }}

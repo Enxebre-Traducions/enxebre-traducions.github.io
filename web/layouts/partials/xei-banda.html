@@ -1,0 +1,19 @@
+{{/* Banda da portada que conta que son as edicións XEI. Recibe a lista de xogos: só sae se algún ten «xei» na ficha. */}}
+{{ $con := slice }}
+{{ range . }}{{ if .Params.xei }}{{ $con = $con | append . }}{{ end }}{{ end }}
+{{ with $con }}
+<section class="xei-banda" id="edicions-xei" aria-labelledby="edicions-xei-titulo">
+  <div class="envoltorio">
+    <div class="xei-banda-caixa">
+      {{ partial "xei-placa.html" "grande" }}
+      <div class="xei-banda-texto">
+        <h2 id="edicions-xei-titulo">Edicións XEI: o xogo, con xeito</h2>
+        <p>Algúns xogos teñen dúas descargas: a tradución de sempre e a <strong>edición XEI</strong>, que ademais trae melloras que podes activar ou non, como máis fluidez, brillo ou dificultade.</p>
+        <p class="xei-banda-xogos">Xa {{ cond (eq (len .) 1) "a ten" "a teñen" }}:
+          {{ range $i, $x := . }}{{ if $i }}, {{ end }}<a href="{{ $x.RelPermalink }}#edicion-xei">{{ $x.Title }}</a>{{ end }}</p>
+      </div>
+      <a class="boton xei-boton" href="{{ "xei/" | relURL }}">Que é unha XEI?</a>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -12,6 +12,10 @@ Traducimos videoxogos ao galego seguindo a norma da Real Academia Galega. Empeza
 
 Non enganamos a ninguén: **as traducións fanse con IA**. A IA traduce os textos e fai o traballo técnico, desde meter o texto na ROM ata debuxar as letras que lle faltan á fonte do xogo. Grazas a iso podemos traducir xogos que doutro xeito nunca chegarían ao galego.
 
+## Edicións XEI
+
+Algúns xogos teñen, á parte da tradución de sempre, unha [edición XEI]({{< relref "xei" >}}): a mesma tradución con melloras opcionais.
+
 ## «Probada por humanos»
 
 Antes de publicar, cada tradución pasa comprobacións automáticas: que cada texto cabe no seu oco, que a ortografía é correcta, que o xogo arranca e que os textos se ven. Pero iso non substitúe xogar.

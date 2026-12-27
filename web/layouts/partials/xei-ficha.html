@@ -1,0 +1,32 @@
+{{/* Bloque da edición XEI dunha ficha. Recibe a páxina do xogo. No front matter:
+     xei: {version, probada, sen_probar ou probada_texto, entrada, melloras: [...], arranxos: [...], galeria: [{imaxe, texto, longa (ocupa todo o ancho)}]}
+     A súa descarga vai na lista «descargas» con «xei: true». */}}
+{{ with .Params.xei }}
+<section class="bloque xei-ficha" id="edicion-xei" aria-labelledby="edicion-xei-titulo">
+  <div class="bloque-cabeceira">
+    <h2 id="edicion-xei-titulo">{{ partial "xei-placa.html" "" }} Que trae a edición XEI</h2>
+    {{ partial "selo.html" (dict "Params" (dict "probada" .probada)) }}
+  </div>
+  <div class="prosa">
+    <p>{{ .entrada | markdownify }} <a href="{{ "xei/" | relURL }}">Que é unha edición XEI?</a></p>
+    {{ with .melloras }}
+    <h3>Que podes cambiar</h3>
+    <ul class="lista-check">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+    {{ end }}
+    {{ with .arranxos }}
+    <h3>Que se arranxou</h3>
+    <ul class="lista-check">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+    {{ end }}
+  </div>
+  {{ with .galeria }}
+  <div class="galeria-grella">
+    {{ range . }}{{ $c := . }}{{ with $.Resources.Get .imaxe }}
+    <figure{{ if $c.longa }} class="galeria-grande"{{ end }}>
+      <a href="{{ .RelPermalink }}"><img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $c.texto }}" loading="lazy"></a>
+      <figcaption>{{ $c.texto }}</figcaption>
+    </figure>
+    {{ end }}{{ end }}
+  </div>
+  {{ end }}
+</section>
+{{ end }}

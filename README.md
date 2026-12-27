@@ -58,6 +58,7 @@ xogos serían meses de enxeñaría inversa en vez de días de tradución.
 | [King of Dragon Pass](https://enxebre-traducions.github.io/xogos/king-of-dragon-pass/) | PC (Linux) | v0.9.1 | Completa | ✅ Si |
 | [Phantasy Star (Japan)](https://enxebre-traducions.github.io/xogos/phantasy-star-sms/) | Master System | v0.9 | Completa (sobre a retradución de SMS Power!) | ⏳ Aínda non: o comezo, en Mesen |
 | [Hades](https://enxebre-traducions.github.io/xogos/hades/) | PC (Linux) | v1.0 | Completa (textos) | ✅ Si |
+| [Silent Hill: Origins (USA)](https://enxebre-traducions.github.io/xogos/silent-hill-origins/) | PlayStation 2 | v0.9 | Completa (textos), con [edición XEI](https://enxebre-traducions.github.io/xei/) | ⏳ Aínda non: ata o hospital, na consola |
 
 «Probada por humanos» quere dicir que unha persoa xogou o xogo enteiro coa
 tradución posta. As que aínda non o están pasaron as comprobacións

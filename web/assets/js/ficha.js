@@ -33,7 +33,7 @@
         xogo: form.dataset.xogo,
         onde: datos.get("onde"),
         cal: datos.get("cal").trim(),
-        version: form.dataset.version,
+        version: datos.get("edicion") || form.dataset.version,
         notas: datos.get("notas").trim(),
       });
       window.open(`${form.dataset.url}?${params}`, "_blank", "noopener");

@@ -1,0 +1,5 @@
+{{/* Lista dos xogos que teñen edición XEI, para a páxina /xei/. */ -}}
+{{ $xogos := (where site.RegularPages "Section" "xogos").ByDate.Reverse }}
+<ul class="xei-lista">
+{{ range $xogos }}{{ if and .Params.xei (not .Params.proximamente) }}<li><a href="{{ .RelPermalink }}#edicion-xei">{{ .Title }}</a> <span class="tenue">({{ partial "sistemas.html" . }})</span></li>
+{{ end }}{{ end }}</ul>

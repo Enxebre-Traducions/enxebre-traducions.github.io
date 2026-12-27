@@ -16,6 +16,7 @@
         <div class="ficha-selo-grande{{ if $p.proximamente }} proximo{{ else if $p.probada }} si{{ else }} non{{ end }}">
           {{ partial "selo.html" . }}
           {{ if $p.proximamente }}<p>{{ $p.proximamente_texto }}</p>{{ else }}{{ partial "probas.html" . }}{{ end }}
+          {{ with $p.xei }}<p class="selo-xei">{{ partial "xei-placa.html" "" }} {{ if .probada }}{{ .probada_texto | default "Tamén xogada enteira." }}{{ else }}{{ .sen_probar }}{{ end }}</p>{{ end }}
         </div>
       </div>
     </div>
@@ -44,6 +45,8 @@
         {{ end }}
       </section>
 
+      {{ partial "xei-ficha.html" . }}
+
       {{ with $p.parcheador }}{{ partial "parcheador.html" $ }}{{ end }}
       {{ with $p.instalador }}{{ partial "instalador.html" $ }}{{ end }}
 
@@ -65,13 +68,14 @@
         <ul class="descargas">
           {{ range $p.descargas }}
           <li>
-            <a class="descarga{{ if .destacada }} destacada{{ end }}" href="{{ if .ficheiro }}{{ .ficheiro | relURL }}{{ else }}{{ .url }}{{ end }}"{{ if .ficheiro }} download{{ end }}>
+            <a class="descarga{{ if .destacada }} destacada{{ end }}{{ if .xei }} descarga-xei{{ end }}" href="{{ if .ficheiro }}{{ .ficheiro | relURL }}{{ else }}{{ .url }}{{ end }}"{{ if .ficheiro }} download{{ end }}>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0l-4.5-4.5M12 14.5l4.5-4.5M4.5 17v2.5h15V17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               <span><strong>{{ .nome }}</strong><small>{{ .nota }}</small></span>
             </a>
           </li>
           {{ end }}
         </ul>
+        {{ if $p.xei }}<p class="descargas-axuda"><a href="#edicion-xei">Que trae a edición XEI?</a></p>{{ end }}
       </section>
       {{ end }}
 

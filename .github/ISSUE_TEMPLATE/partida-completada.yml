@@ -27,6 +27,7 @@ body:
         - God of War (PS2)
         - King of Dragon Pass (PC)
         - Hades (PC)
+        - "Silent Hill: Origins (PS2)"
         - Outro
     validations:
       required: true
