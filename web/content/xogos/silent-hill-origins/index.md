@@ -55,16 +55,16 @@ descargas:
     destacada: true
   - nome: "Tradución + XEI"
     xei: true
-    nota: "Versión 0.9 (.zip, 620 KB). En galego e con melloras opcionais"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9/Silent-Hill-Origins-XEI-en-galego-PS2-0.9.zip"
+    nota: "Versión 0.9.1 (.zip, 620 KB). En galego e con melloras opcionais"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.1/Silent-Hill-Origins-XEI-en-galego-PS2-0.9.1.zip"
   - nome: "XEI solta, sen traducir"
     xei: true
-    nota: "Versión 0.9 (.zip, 590 KB). Só as melloras, para xogar noutra lingua · Improvements only, in English and 4 more languages"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9/Silent-Hill-Origins-XEI-only-PS2-0.9.zip"
+    nota: "Versión 0.9.1 (.zip, 590 KB). Só as melloras, para xogar noutra lingua · Improvements only, in English and 4 more languages"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.1/Silent-Hill-Origins-XEI-only-PS2-0.9.1.zip"
 
 # A edición XEI do xogo: ver layouts/partials/xei-ficha.html
 xei:
-  version: "0.9"
+  version: "0.9.1"
   probada: false
   sen_probar: "Unha persoa probou o comezo e vai ben. No emulador comprobáronse as opcións e entrouse en cada zona, pero aínda ninguén a xogou enteira."
   entrada: "A mesma tradución e, no menú de opcións, unha páxina nova: «Opcións XEI». Cada quen escolle o que quere cambiar."
@@ -73,10 +73,12 @@ xei:
     - "**Fluidez:** 60 imaxes por segundo, que é como vén, ou as 30 do orixinal (50 ou 25 nos modos 576)"
     - "**Dificultade:** fácil, normal ou difícil"
     - "**Brillo:** cinco niveis, para as zonas máis escuras"
+    - "**Efectos de luz:** completos ou lixeiros. Os lixeiros danlle menos traballo á consola e a imaxe case non cambia: quitan as sombras do escenario coa lanterna, o suavizado desa luz e o resplandor da casa en lapas"
     - "**Comezar en:** o principio, o hospital, o sanatorio, o teatro, o motel ou o tramo final"
     - "**Desgaste das armas** e **cansazo ao correr:** normal, a metade ou nada"
     - "**Franxas negras das escenas:** con elas ou sen elas"
     - "As opcións extras, abertas desde o principio"
+    - "**Contador de FPS** nunha esquina, que vén apagado"
   arranxos:
     - "Ao recargar, o cursor do inventario xa non cambia de sitio"
     - "Volven soar os menús despois do vídeo do título"
@@ -111,6 +113,12 @@ Está traducido enteiro ao galego, tomando o inglés como base. No xogo, o galeg
 - **XEI solta**, se só queres as melloras. O xogo queda nos seus cinco idiomas (inglés, francés, italiano, alemán e castelán) e o menú das melloras sae no que escollas. O LEME vén en castelán e en inglés.
 
 As partidas gardadas coa «Só tradución» seguen valendo na XEI.
+
+### Se na consola vai a tiróns
+
+A 60 imaxes por segundo hai sitios nos que unha PlayStation 2 non chega, como a casa en lapas do comezo. Na XEI podes probar, por esta orde: poñer os **efectos de luz lixeiros**, apagar o **filtro de ruído** (en Opcións extras) ou escoller un dos **modos 576**, que van a 50.
+
+A opción dos efectos de luz é nova da XEI 0.9.1 e aínda non está medida nunha consola. Se a probas, cóntanos que tal.
 
 ### Como se parchea
 
