@@ -66,7 +66,7 @@ descargas:
 xei:
   version: "0.9.1"
   probada: false
-  sen_probar: "Unha persoa probou o comezo e vai ben. No emulador comprobáronse as opcións e entrouse en cada zona, pero aínda ninguén a xogou enteira."
+  sen_probar: "Unha persoa probouna nunha PlayStation 2 e vai ben co modo 2 de OPL. No emulador comprobáronse as opcións e entrouse en cada zona, pero aínda non consta que ninguén a xogase enteira."
   entrada: "A mesma tradución e, no menú de opcións, unha páxina nova: «Opcións XEI». Cada quen escolle o que quere cambiar."
   melloras:
     - "**Modo de imaxe:** 480i, 480p, 576i ou 576p. Se a túa pantalla non admite o que escolles, aos 10 segundos volve o de antes"
@@ -114,11 +114,10 @@ Está traducido enteiro ao galego, tomando o inglés como base. No xogo, o galeg
 
 As partidas gardadas coa «Só tradución» seguen valendo na XEI.
 
-### Se na consola vai a tiróns
+### A XEI nunha PlayStation 2
 
-A 60 imaxes por segundo hai sitios nos que unha PlayStation 2 non chega, como a casa en lapas do comezo. Na XEI podes probar, por esta orde: poñer os **efectos de luz lixeiros**, apagar o **filtro de ruído** (en Opcións extras) ou escoller un dos **modos 576**, que van a 50.
-
-A opción dos efectos de luz é nova da XEI 0.9.1 e aínda non está medida nunha consola. Se a probas, cóntanos que tal.
+- **Con OPL, activa o modo 2** na configuración do xogo, para evitar que se colgue. Se aínda así se colga, desactiva tamén o **IGR**.
+- **Rendemento:** en xeral aguanta os 50/60 FPS, pero nalgunhas zonas baixa a 30-40. Inflúen o **16:9**, o **filtro de ruído** e os **efectos de luz** (completos ou lixeiros).
 
 ### Como se parchea
 
