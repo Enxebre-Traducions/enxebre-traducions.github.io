@@ -76,7 +76,7 @@ xei:
   version: "0.8"
   probada: false
   sen_probar: "As melloras probáronse só no emulador, e non todas: falta manter o botón co minotauro, o sátiro, a hidra, Ares e a Ira de Poseidón. Aínda ninguén a xogou enteira."
-  entrada: "A mesma tradución, con dobraxe ou sen ela, e, premendo **L1 + SELECT** mentres xogas, un menú con dez melloras. Veñen postas, menos o modo progresivo, e podes quitar as que non queiras."
+  entrada: "A mesma tradución, con dobraxe ou sen ela, e, premendo **L1 + SELECT** mentres xogas, un menú con nove melloras. Veñen todas postas e podes quitar as que non queiras."
   melloras:
     - "**Manter o botón premido abonda:** xa non hai que premelo moi rápido nas reixas nin nos remates dos inimigos"
     - "**Caer só quita media vida**, e volves ao último sitio firme. Con media vida ou menos, morres"
@@ -87,7 +87,7 @@ xei:
     - "**Volver antes ao morrer**, e sen a oferta de baixar a fácil"
     - "**Hades:** oito puntos de control máis, antes das partes difíciles"
     - "**Combate final:** a familia recibe a metade de dano"
-    - "**Modo progresivo (480p):** se non o confirmas en 15 segundos, quítase. Hai que poñelo cada vez que xogas"
+    - "O **modo progresivo (480p)**, que xa está nas opcións do menú principal, pódese cambiar tamén desde este menú, sen deixar a partida"
     - "Ademais, **R3 salta as escenas e os vídeos**. Isto vai sempre activado"
   galeria:
     - imaxe: "capturas/xei-melloras.png"
