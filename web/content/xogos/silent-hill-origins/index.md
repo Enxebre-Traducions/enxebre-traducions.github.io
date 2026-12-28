@@ -117,7 +117,8 @@ As partidas gardadas coa «Só tradución» seguen valendo na XEI.
 ### A XEI nunha PlayStation 2
 
 - **Con OPL, activa o modo 2** na configuración do xogo, para evitar que se colgue. Se aínda así se colga, desactiva tamén o **IGR**.
-- **Rendemento:** en xeral aguanta os 50/60 FPS, pero nalgunhas zonas baixa a 30-40. Inflúen o **16:9**, o **filtro de ruído** e os **efectos de luz** (completos ou lixeiros).
+- **Rendemento:** en xeral aguanta os 50/60 FPS, pero nalgunhas zonas baixa a 30-40.
+- **Inflúe no rendemento:** activar ou desactivar o 16:9 e o filtro de ruído, e poñer os efectos de luz completos ou lixeiros.
 
 ### Como se parchea
 
