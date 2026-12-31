@@ -1,17 +1,18 @@
 ---
 title: "Silent Hill: Origins"
 date: 2026-12-27
+lastmod: 2026-12-31
 subtitulo: "A orixe do pobo da néboa: o camioneiro Travis Grady, en galego."
 sistema: "PS2"
 plataforma: "PlayStation 2"
 ano: 2008
 compania: "Climax Studios / Konami"
 xenero: "Terror"
-version: "0.9"
+version: "0.9.5"
 estado: "Completa (textos)"
 
 probada: false
-sen_probar: "Unha persoa xogouna nunha PlayStation 2 ata o hospital, sen atopar textos rotos nin letras raras. Aínda non se probou ata o final."
+sen_probar: "Está probada durante varias horas en hardware orixinal, nunha PlayStation 2. Aínda non consta que ninguén a xogase ata o final."
 
 portada: "capturas/titulo.png"
 # capturas que saen tamén no escaparate da portada da web (teñen que amosar o galego)
@@ -21,6 +22,10 @@ escaparate:
 galeria:
   - imaxe: "capturas/inventario.png"
     texto: "O inventario: os obxectos e as súas descricións"
+  - imaxe: "capturas/mapa-pobo.png"
+    texto: "O mapa do pobo"
+  - imaxe: "capturas/mapa-hospital.png"
+    texto: "O mapa do hospital Alchemilla"
   - imaxe: "capturas/titulo.png"
     texto: "O menú principal, cos botóns redebuxados en galego"
   - imaxe: "capturas/radio.png"
@@ -35,6 +40,7 @@ traducido:
   - "Os nomes e as descricións dos obxectos"
   - "Os menús, as opcións, os consellos e os avisos da MEMORY CARD"
   - "Os botóns do menú principal, que van debuxados"
+  - "Os mapas (as rúas e os negocios conservan o seu nome)"
 sen_traducir_titulo: "Que non está en galego"
 sen_traducir:
   - "As voces, que quedan en inglés, como no orixinal"
@@ -50,36 +56,39 @@ rom:
 
 descargas:
   - nome: "Só tradución"
-    nota: "Versión 0.9 (.zip, 600 KB). O xogo orixinal, en galego"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9/Silent-Hill-Origins-en-galego-PS2-0.9.zip"
+    nota: "Versión 0.9.5 (.zip, 1,2 MB). O xogo orixinal, en galego"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.5/Silent-Hill-Origins-en-galego-PS2-0.9.5.zip"
     destacada: true
   - nome: "Tradución + XEI"
     xei: true
-    nota: "Versión 0.9.1 (.zip, 620 KB). En galego e con melloras opcionais"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.1/Silent-Hill-Origins-XEI-en-galego-PS2-0.9.1.zip"
+    nota: "Versión 0.9.5 (.zip, 92 MB). En galego e con melloras opcionais"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.5/Silent-Hill-Origins-XEI-en-galego-PS2-0.9.5.zip"
   - nome: "XEI solta, sen traducir"
     xei: true
-    nota: "Versión 0.9.1 (.zip, 590 KB). Só as melloras, para xogar noutra lingua · Improvements only, in English and 4 more languages"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.1/Silent-Hill-Origins-XEI-only-PS2-0.9.1.zip"
+    nota: "Versión 0.9.5 (.zip, 91 MB). Só as melloras, para xogar noutra lingua · Improvements only, in English and 4 more languages"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.5/Silent-Hill-Origins-XEI-only-PS2-0.9.5.zip"
 
 # A edición XEI do xogo: ver layouts/partials/xei-ficha.html
 xei:
-  version: "0.9.1"
+  version: "0.9.5"
   probada: false
-  sen_probar: "Unha persoa probouna nunha PlayStation 2 e vai ben co modo 2 de OPL. No emulador comprobáronse as opcións e entrouse en cada zona, pero aínda non consta que ninguén a xogase enteira."
+  sen_probar: "Está probada durante varias horas en hardware orixinal, nunha PlayStation 2, co modo 2 de OPL. Aínda non consta que ninguén a xogase ata o final."
   entrada: "A mesma tradución e, no menú de opcións, unha páxina nova: «Opcións XEI». Cada quen escolle o que quere cambiar."
   melloras:
     - "**Modo de imaxe:** 480i, 480p, 576i ou 576p. Se a túa pantalla non admite o que escolles, aos 10 segundos volve o de antes"
     - "**Fluidez:** 60 imaxes por segundo, que é como vén, ou as 30 do orixinal (50 ou 25 nos modos 576)"
     - "**Dificultade:** fácil, normal ou difícil"
     - "**Brillo:** cinco niveis, para as zonas máis escuras"
-    - "**Efectos de luz:** completos ou lixeiros. Os lixeiros danlle menos traballo á consola e a imaxe case non cambia: quitan as sombras do escenario coa lanterna, o suavizado desa luz e o resplandor da casa en lapas"
+    - "**Luz ambiental:** normal, +1, +2 ou +3. Deixa ver algo fóra da lanterna nos interiores máis escuros"
+    - "**Efectos de luz:** completos, lixeiros ou mínimos. Os lixeiros danlle menos traballo á consola e a imaxe case non cambia: quitan as sombras do escenario coa lanterna, o suavizado desa luz e o resplandor da casa en lapas. Os mínimos quitan ademais as outras sombras da lanterna"
+    - "**Néboa e fume:** completa, a metade, pouca ou ningunha"
     - "**Comezar en:** o principio, o hospital, o sanatorio, o teatro, o motel ou o tramo final"
     - "**Desgaste das armas** e **cansazo ao correr:** normal, a metade ou nada"
     - "**Franxas negras das escenas:** con elas ou sen elas"
     - "As opcións extras, abertas desde o principio"
-    - "**Contador de FPS** nunha esquina, que vén apagado"
+    - "**Contador de FPS** nunha esquina, que vén apagado. O detallado amosa tamén canto tardan o procesador e o debuxo"
   arranxos:
+    - "O rendemento na consola: os escenarios vense igual, pero danlle moito menos traballo á PlayStation 2"
     - "Ao recargar, o cursor do inventario xa non cambia de sitio"
     - "Volven soar os menús despois do vídeo do título"
     - "Os inimigos mortos xa non deixan unha sombra redonda"
@@ -87,6 +96,9 @@ xei:
   galeria:
     - imaxe: "capturas/xei-brillo.png"
       texto: "O mesmo sitio co brillo normal e con +2"
+      longa: true
+    - imaxe: "capturas/xei-luz-ambiental.png"
+      texto: "O mesmo sitio coa luz ambiental normal e con +3"
       longa: true
     - imaxe: "capturas/xei-opcions.png"
       texto: "A páxina «Opcións XEI»"
@@ -117,8 +129,14 @@ As partidas gardadas coa «Só tradución» seguen valendo na XEI.
 ### A XEI nunha PlayStation 2
 
 - **Con OPL, activa o modo 2** na configuración do xogo, para evitar que se colgue. Se aínda así se colga, desactiva tamén o **IGR**.
-- **Rendemento:** en xeral aguanta os 50/60 FPS, pero nalgunhas zonas baixa a 30-40.
-- **Inflúe no rendemento:** activar ou desactivar o 16:9 e o filtro de ruído, e poñer os efectos de luz completos ou lixeiros.
+
+A versión 0.9.5 está probada durante varias horas en hardware orixinal, con todos os gráficos activados:
+
+- **En 4:3:** non se detectaron caídas de FPS.
+- **En 16:9 a 576p:** tampouco se detectaron.
+- **En 16:9 a 480p:** hai caídas nalgunhas zonas.
+
+Se notas algunha, volve ao 4:3, usa o 576p (vai a 50 FPS) ou baixa os efectos de luz, a néboa ou o filtro de ruído.
 
 ### Como se parchea
 
