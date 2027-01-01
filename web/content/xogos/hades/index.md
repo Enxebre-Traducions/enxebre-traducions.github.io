@@ -64,6 +64,10 @@ descargas:
 
 creditos:
   - ["Tradución", "Enxebre Traducións, con IA"]
+
+# Atopouno ferramentas/videos_youtube.py
+video:
+  youtube: "umxg8G2IU68"
 ---
 
 *Hades* é un roguelike de acción de Supergiant Games: es Zagreo, o fillo de Hades, e queres fuxir do Inframundo. Cada intento é unha carreira por salas cheas de inimigos, coa axuda das bendicións dos deuses do Olimpo; cando morres, volves á Casa de Hades, falas con todo o mundo e volves probar. A historia avanza a cada intento, e a maior parte do xogo son conversas.
