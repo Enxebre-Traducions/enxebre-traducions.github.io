@@ -11,8 +11,9 @@ xenero: "Terror"
 version: "0.9.5"
 estado: "Completa (textos)"
 
-probada: false
-sen_probar: "Está probada durante varias horas en hardware orixinal, nunha PlayStation 2. Aínda non consta que ninguén a xogase ata o final."
+probada: true
+probada_data: 2027-01-01
+probada_texto: "Unha persoa xogouna coa tradución posta, en hardware orixinal: nunha PlayStation 2."
 
 portada: "capturas/titulo.png"
 # capturas que saen tamén no escaparate da portada da web (teñen que amosar o galego)
@@ -71,8 +72,8 @@ descargas:
 # A edición XEI do xogo: ver layouts/partials/xei-ficha.html
 xei:
   version: "0.9.5"
-  probada: false
-  sen_probar: "Está probada durante varias horas en hardware orixinal, nunha PlayStation 2, co modo 2 de OPL. Aínda non consta que ninguén a xogase ata o final."
+  probada: true
+  probada_texto: "Tamén probada nunha PlayStation 2, co modo 2 de OPL."
   entrada: "A mesma tradución e, no menú de opcións, unha páxina nova: «Opcións XEI». Cada quen escolle o que quere cambiar."
   melloras:
     - "**Modo de imaxe:** 480i, 480p, 576i ou 576p. Se a túa pantalla non admite o que escolles, aos 10 segundos volve o de antes"
