@@ -241,7 +241,7 @@ code, kbd { font-family: var(--mono); font-size: .88em; }
   .heroe-cifras dd { font-size: 1.7rem; }
 }
 
-/* Escaparate: capturas en galego de todas as fichas, unha tras outra (sitio.js).
+/* Escaparate: capturas en galego de todas as fichas, ao chou (sitio.js).
    Sen JS vese só a primeira. */
 .escaparate { justify-self: end; width: min(100%, 520px); }
 .escaparate-diapos { display: grid; }
@@ -276,14 +276,6 @@ code, kbd { font-family: var(--mono); font-size: .88em; }
 .amosa-orixinal .escaparate-en, .amosa-orixinal .escaparate-etiqueta-en { opacity: 1; }
 .amosa-orixinal .escaparate-gl, .amosa-orixinal .escaparate-etiqueta-gl { opacity: 0; }
 .escaparate-pe { display: block; text-align: center; margin-top: 18px; font-size: .9rem; }
-.escaparate-puntos { display: flex; justify-content: center; gap: 2px; margin-top: 6px; }
-.escaparate-puntos button { display: grid; place-items: center; flex: 0 1 28px; min-width: 0; width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; }
-.escaparate-puntos button::before {
-  content: ""; width: 8px; height: 8px; border-radius: 4px;
-  background: color-mix(in srgb, var(--tinta) 25%, transparent); transition: width .3s, background-color .3s;
-}
-.escaparate-puntos button[aria-current="true"]::before { width: 22px; background: var(--acento); }
-.escaparate-puntos button:hover::before { background: var(--acento); }
 @media (prefers-reduced-motion: reduce) {
   .escaparate-diapo, .escaparate-pantalla, .escaparate-pantalla img, .crt-etiqueta { transition: none; }
 }

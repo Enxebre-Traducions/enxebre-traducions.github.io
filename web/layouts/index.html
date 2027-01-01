@@ -6,7 +6,7 @@
 {{ $probadas := where $xogos "Params.probada" true }}
 
 {{/* Escaparate: de cada xogo, a portada (sempre ten que amosar o galego) e as capturas que a ficha
-     poña en «escaparate», cos xogos máis novos primeiro. Se a imaxe ten a súa parella no comparador
+     poña en «escaparate», ao chou (sitio.js). Se a imaxe ten a súa parella no comparador
      da ficha, ensínase un momento o orixinal antes do galego. Con «escaparate_sen_portada: true» a portada
      non sae (para cando a portada non leva texto en galego, como o logo do final de P.T.). */}}
 {{ $diapos := slice }}
@@ -62,8 +62,16 @@
         </a>
         {{ end }}
       </div>
-      <div class="escaparate-puntos" data-puntos hidden></div>
     </div>
+    {{/* antes de pintar: que a primeira captura xa sexa unha calquera, sen ver pasar outra */}}
+    <script>
+      (() => {
+        const d = document.querySelectorAll("[data-diapo]"), x = d[Math.floor(Math.random() * d.length)];
+        d[0].classList.remove("activa"); d[0].hidden = true;
+        x.classList.add("activa"); x.hidden = false;
+        x.querySelectorAll("img").forEach((i) => { i.loading = "eager"; });
+      })();
+    </script>
     {{ end }}
   </div>
 </section>
