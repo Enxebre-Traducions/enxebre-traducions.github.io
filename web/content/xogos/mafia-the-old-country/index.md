@@ -59,7 +59,7 @@ instalador:
     - "Fai dobre clic en `instalar.sh` (se pregunta que facer, escolle *Executar*). Ábrese unha xanela de terminal onde só tes que ir respondendo: busca o xogo el só (Steam, Heroic, Lutris, Bottles, Wine, ~/Games…) e pregúntache en cal das copias o pon; escribe o número e preme Intro. Se o tes noutro sitio, escolle «0» e indícalle a carpeta do xogo."
     - "Abre o xogo, vai a *Opcións > Axustes > Lingua* e, en *Idioma do texto*, escolle **Galego** (co xogo en inglés: *Options > Settings > Language > Text Language*, **Galician**)."
     - "Para deixalo como estaba: dobre clic en `desinstalar.sh`."
-  nota: "As voces escóllense á parte, en *Idioma dos diálogos*. O galego ocupa o sitio do español de Latinoamérica, que só ten textos: o castelán de España, cos seus textos e as súas voces, segue como estaba. Se tes o xogo noutra lingua, como o francés ou o alemán, o galego aparece na lista co nome do español de Latinoamérica. Tamén se pode poñer a man: copia o ficheiro da carpeta `datos` en `MafiaTheOldCountry/Content/Paks`, dentro da carpeta do xogo. Se o dobre clic abre o texto do ficheiro en vez de executalo (pasa en GNOME), fai clic dereito nel e escolle executalo como programa, ou abre unha terminal na carpeta e escribe `bash instalar.sh`."
+  nota: "As voces escóllense á parte, en *Idioma dos diálogos*: recomendamos **Siciliano**, cos subtítulos en galego. O galego ocupa o sitio do español de Latinoamérica, que só ten textos: o castelán de España, cos seus textos e as súas voces, segue como estaba. Se tes o xogo noutra lingua, como o francés ou o alemán, o galego aparece na lista co nome do español de Latinoamérica. Tamén se pode poñer a man: copia o ficheiro da carpeta `datos` en `MafiaTheOldCountry/Content/Paks`, dentro da carpeta do xogo. Se o dobre clic abre o texto do ficheiro en vez de executalo (pasa en GNOME), fai clic dereito nel e escolle executalo como programa, ou abre unha terminal na carpeta e escribe `bash instalar.sh`."
 
 descargas:
   - nome: "Mafia: The Old Country en galego"
@@ -73,6 +73,8 @@ creditos:
 
 *Mafia: The Old Country* conta as orixes da mafia na Sicilia de comezos do século XX. Es Enzo Favara, vendido de neno a unha mina de xofre, que consegue fuxir e entra ao servizo da familia de don Torrisi. Hai tiros, duelos a coitelo, persecucións a cabalo e en coche e, sobre todo, unha historia moi de cine.
 
-A tradución pon en galego todo o texto: preto de vinte e cinco mil frases entre diálogos, subtítulos, menús, obxectivos, periódicos, cartas e notas. As voces quedan como no xogo: podes xogar coas castelás, coas inglesas ou coas sicilianas, cos subtítulos en galego.
+A tradución pon en galego todo o texto: preto de vinte e cinco mil frases entre diálogos, subtítulos, menús, obxectivos, periódicos, cartas e notas. As voces quedan como no xogo.
+
+**Recomendamos xogar coas voces en siciliano**, a lingua da xente desta historia, cos subtítulos en galego: escolle *Siciliano* en *Idioma dos diálogos*. Se o prefires, tamén están as castelás e as inglesas.
 
 Unha persoa xogou os primeiros capítulos coa tradución posta. O resto está traducido igual, pero aínda non o xogou ninguén ata o final: se atopas algunha frase rara, avísanos.
