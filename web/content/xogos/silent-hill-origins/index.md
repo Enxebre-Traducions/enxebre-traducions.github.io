@@ -1,19 +1,24 @@
 ---
 title: "Silent Hill: Origins"
 date: 2026-12-27
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 subtitulo: "A orixe do pobo da néboa: o camioneiro Travis Grady, en galego."
 sistema: "PS2"
 plataforma: "PlayStation 2"
 ano: 2008
 compania: "Climax Studios / Konami"
 xenero: "Terror"
-version: "0.9.5"
+version: "1.0.0"
 estado: "Completa (textos)"
 
 probada: true
 probada_data: 2027-01-01
-probada_texto: "Unha persoa xogouna coa tradución posta, en hardware orixinal: nunha PlayStation 2."
+probada_texto: "Unha persoa xogouna enteira, de principio a fin, en hardware orixinal."
+probas:
+  emuladores: []
+  hardware:
+    - nome: "PlayStation 2, con OPL e MX4SIO"
+      data: 2027-01-01
 
 portada: "capturas/titulo.png"
 # capturas que saen tamén no escaparate da portada da web (teñen que amosar o galego)
@@ -57,23 +62,23 @@ rom:
 
 descargas:
   - nome: "Só tradución"
-    nota: "Versión 0.9.5 (.zip, 1,2 MB). O xogo orixinal, en galego"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.5/Silent-Hill-Origins-en-galego-PS2-0.9.5.zip"
+    nota: "Versión 1.0.0 (.zip, 1,2 MB). O xogo orixinal, en galego"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v1.0.0/Silent-Hill-Origins-en-galego-PS2-1.0.0.zip"
     destacada: true
   - nome: "Tradución + XEI"
     xei: true
-    nota: "Versión 0.9.5 (.zip, 92 MB). En galego e con melloras opcionais"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.5/Silent-Hill-Origins-XEI-en-galego-PS2-0.9.5.zip"
+    nota: "Versión 1.0.0 (.zip, 92 MB). En galego e con melloras opcionais"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v1.0.0/Silent-Hill-Origins-XEI-en-galego-PS2-1.0.0.zip"
   - nome: "XEI solta, sen traducir"
     xei: true
-    nota: "Versión 0.9.5 (.zip, 91 MB). Só as melloras, para xogar noutra lingua · Improvements only, in English and 4 more languages"
-    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v0.9.5/Silent-Hill-Origins-XEI-only-PS2-0.9.5.zip"
+    nota: "Versión 1.0.0 (.zip, 91 MB). Só as melloras, para xogar noutra lingua · Improvements only, in English and 4 more languages"
+    url: "https://github.com/enxebre-traducions/enxebre-traducions.github.io/releases/download/silent-hill-origins-v1.0.0/Silent-Hill-Origins-XEI-only-PS2-1.0.0.zip"
 
 # A edición XEI do xogo: ver layouts/partials/xei-ficha.html
 xei:
-  version: "0.9.5"
+  version: "1.0.0"
   probada: true
-  probada_texto: "Tamén probada nunha PlayStation 2, co modo 2 de OPL."
+  probada_texto: "É a edición que se xogou enteira, nunha PlayStation 2 con MX4SIO, co modo 2 de OPL e sen IGR."
   entrada: "A mesma tradución e, no menú de opcións, unha páxina nova: «Opcións XEI». Cada quen escolle o que quere cambiar."
   melloras:
     - "**Modo de imaxe:** 480i, 480p, 576i ou 576p. Se a túa pantalla non admite o que escolles, aos 10 segundos volve o de antes"
@@ -129,9 +134,9 @@ As partidas gardadas coa «Só tradución» seguen valendo na XEI.
 
 ### A XEI nunha PlayStation 2
 
-- **Con OPL, activa o modo 2** na configuración do xogo, para evitar que se colgue. Se aínda así se colga, desactiva tamén o **IGR**.
+- **Con OPL, activa o modo 2 e desactiva o IGR** na configuración do xogo, para evitar que se colgue.
 
-A versión 0.9.5 está probada durante varias horas en hardware orixinal, con todos os gráficos activados:
+Xogouse enteira en hardware orixinal, desde MX4SIO. Con todos os gráficos activados:
 
 - **En 4:3:** non se detectaron caídas de FPS.
 - **En 16:9 a 576p:** tampouco se detectaron.
