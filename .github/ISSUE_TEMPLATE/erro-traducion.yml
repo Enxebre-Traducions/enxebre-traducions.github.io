@@ -28,6 +28,7 @@ body:
         - King of Dragon Pass (PC)
         - Hades (PC)
         - "Silent Hill: Origins (PS2)"
+        - "Mafia: The Old Country (PC)"
         - Outro
     validations:
       required: true
